@@ -81,6 +81,22 @@ def test_procedures_are_well_formed(root):
         assert f"('{t.upper()}')" in load, f"{t} missing from SP_LOAD_STAGING"
 
 
+def test_procedure_headers_follow_snowflake_clause_order(root):
+    """CREATE PROCEDURE clauses must appear in the order Snowflake's grammar requires
+    (RETURNS, LANGUAGE, ..., COMMENT, EXECUTE AS, AS) or the statement fails to compile."""
+    order = [r"\bRETURNS\b", r"\bLANGUAGE\b", r"\b(?:CALLED ON NULL INPUT|RETURNS NULL ON NULL INPUT|STRICT)\b",
+             r"\b(?:VOLATILE|IMMUTABLE)\b", r"\bCOMMENT\s*=", r"\bEXECUTE\s+AS\b", r"\bAS\s*\$\$"]
+    headers = []
+    for f in ("02_sp_load_staging.sql", "03_sp_build_core.sql", "05_reconciliation.sql", "06_daily_refresh.sql"):
+        headers += [(f, h) for h in re.findall(r"CREATE OR REPLACE PROCEDURE\s+[\w.]+\(.*?\)(.*?\$\$)",
+                                               snow(root, f), flags=re.S)]
+    assert len(headers) == 4
+    for f, header in headers:
+        header = re.sub(r"'[^']*'", "''", header)            # ignore words inside the COMMENT text
+        found = [m.start() for m in (re.search(c, header) for c in order) if m]
+        assert found == sorted(found), f"{f}: procedure clauses out of order"
+
+
 # ------------------------------------------------------------------------------------------------
 @pytest.fixture(scope="module")
 def snowflake_like(spark, raw, silver, built, tmp_path_factory, root):
