@@ -128,7 +128,9 @@ Names used below - pick your own and keep a note of them:
 2. Open `azure/databricks/notebooks/00_setup_and_checks`, attach your cluster, fill in the `storage_account`
    widget, *Run all*. ✅ "All 8 source folders found."
 3. Run `01_bronze_ingest` with the same widgets. ✅ 9 tables, 762,931 rows loaded.
-   Run it again: ✅ 0 new rows - Auto Loader remembers what it has loaded.
+   Run it again with `run_id` set to `manual-2`: ✅ 0 new rows - Auto Loader remembers what it has loaded.
+   (The count only includes rows tagged with the current `run_id`, so rerunning as `manual` shows 762,931
+   again even though nothing new was loaded. ADF passes a new run id every time.)
 4. Run `02_silver_transform`. ✅ "Records passing every rule: 92.5% raw -> 99.8% silver", and
    `lake/export/silver/` holds 12 folders of Parquet.
 
@@ -241,6 +243,7 @@ Snowflake in step 7; the private key goes into Key Vault in step 8.
 | Cluster won't start: quota / "QuotaExceeded" | Subscription still on free trial, or no vCPU quota for that VM family. Upgrade to pay-as-you-go; request quota (step 3) |
 | `403` / `AuthorizationPermissionMismatch` reading `abfss://` | Access connector missing **Storage Blob Data Contributor**, or role assignment still propagating (wait 5-10 min) |
 | `00_setup` can't list landing | External location URL must be `abfss://lake@<account>.dfs.core.windows.net/` (dfs, not blob) |
+| `CONFIG_NOT_AVAILABLE` ... `spark.sql.parquet.outputTimestampType` | Notebook is attached to **Serverless**. Switch the compute dropdown to your cluster and *Run all* again |
 | `ModuleNotFoundError: insurance_etl` | Run the notebooks from the **Git folder**, not a copied notebook; the code imports from `azure/databricks/` |
 | Snowflake `LIST @STAGING.SILVER_STAGE` is empty or denied | Consent URL not accepted, or the Snowflake app lacks **Storage Blob Data Reader**; stage URL uses `blob.core.windows.net` |
 | `COPY INTO` column mismatch | A silver column changed: update `01_staging_and_audit.sql`. The local test `test_staging_loaded_every_silver_row` catches this |
