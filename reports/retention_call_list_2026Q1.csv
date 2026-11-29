@@ -1,0 +1,1165 @@
+policy_id,customer_id,segment,product_code,channel,payment_method,annual_premium,risk_score,primary_reason,suggested_action
+P1004930,C105976,New customers (first ~2 years),HDP,Direct,Credit Card,1171.04,0.3955,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005146,C111230,Established single-product,HDP,Direct,Credit Card,1036.05,0.2878,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013976,C101510,New customers (first ~2 years),HDP,Direct,Credit Card,1122.09,0.2437,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000805,C109131,Established single-product,HDP,Direct,Credit Card,1445.63,0.2073,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005993,C110167,New customers (first ~2 years),HDP,Direct,Credit Card,1432.47,0.197,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013155,C102875,New customers (first ~2 years),HDP,Direct,Credit Card,1631.26,0.1855,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010289,C107103,Active health-plan claimants,HDP,Career Advisor,Credit Card,2234.42,0.1827,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007691,C106308,New customers (first ~2 years),CI,Direct,Credit Card,770.06,0.1796,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015877,C100757,New customers (first ~2 years),HDP,Direct,Credit Card,2284.43,0.1712,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010341,C111336,Established single-product,DI,Direct,Credit Card,1110.8,0.1666,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016136,C106728,New customers (first ~2 years),HDP,Direct,Credit Card,1450.22,0.1635,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012956,C103244,Active health-plan claimants,HDP,Direct,Credit Card,2769.63,0.1632,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005545,C101980,"Multi-product, high value",HDP,Direct,Cheque/EFT,2520.89,0.1612,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001739,C111997,Active health-plan claimants,HDP,Bank Partner,Credit Card,2458.01,0.1605,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011178,C103313,Active health-plan claimants,HDP,Broker,Cheque/EFT,2731.03,0.1595,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011611,C103249,New customers (first ~2 years),DI,Direct,Credit Card,1304.68,0.1587,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003896,C108912,Active health-plan claimants,HDP,Career Advisor,Credit Card,1285.37,0.1534,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013767,C107187,Established single-product,TERM20,Direct,Cheque/EFT,127.63,0.1516,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009987,C101804,Active health-plan claimants,HDP,Direct,Credit Card,4802.66,0.1512,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005370,C111056,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,4441.87,0.1511,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007001,C106719,New customers (first ~2 years),HDP,Bank Partner,Credit Card,3026.9,0.1499,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005842,C110263,Active health-plan claimants,HDP,Bank Partner,Cheque/EFT,1481.92,0.1497,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013709,C108464,Active health-plan claimants,HDP,Direct,Cheque/EFT,1807.28,0.1481,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012305,C103617,Active health-plan claimants,HDP,Direct,Credit Card,2166.43,0.1471,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015854,C103403,New customers (first ~2 years),HDP,Direct,Credit Card,1042.53,0.1444,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015258,C103747,New customers (first ~2 years),HDP,Direct,Credit Card,1487.16,0.1441,Recent complaint,Close the loop on the complaint before renewal
+P1007946,C104964,Active health-plan claimants,HDP,Career Advisor,Credit Card,2335.14,0.1434,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009853,C110317,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,1780.16,0.1431,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011059,C111477,Active health-plan claimants,HDP,Career Advisor,Credit Card,1279.21,0.141,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000102,C103006,New customers (first ~2 years),HDP,Direct,Credit Card,2014.28,0.1401,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011727,C106455,New customers (first ~2 years),CI,Broker,Credit Card,847.21,0.1392,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006629,C101253,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1691.8,0.1385,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014067,C111609,Active health-plan claimants,HDP,Direct,Credit Card,3521.96,0.1378,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013683,C106300,Established single-product,TERM20,Direct,Credit Card,632.72,0.1372,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015302,C111087,New customers (first ~2 years),DI,Direct,Credit Card,1501.75,0.1363,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003545,C101327,New customers (first ~2 years),HDP,Broker,Credit Card,2230.8,0.1354,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006825,C104847,Active health-plan claimants,HDP,Broker,Cheque/EFT,1656.49,0.1351,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004641,C100563,Active health-plan claimants,HDP,Direct,Credit Card,3925.71,0.1344,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006268,C108354,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,3145.48,0.1334,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006490,C106055,New customers (first ~2 years),DI,Broker,Pre-Authorized Debit,2051.69,0.1329,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006235,C106062,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1808.99,0.1328,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013506,C101274,"Multi-product, high value",DI,Direct,Cheque/EFT,2422.28,0.1322,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013247,C107832,Active health-plan claimants,HDP,Direct,Credit Card,2602.02,0.1321,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000379,C108733,New customers (first ~2 years),HDP,Direct,Credit Card,2215.98,0.1314,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000782,C103917,Active health-plan claimants,HDP,Broker,Cheque/EFT,1777.96,0.1311,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010020,C110987,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,1665.08,0.1309,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015580,C101717,Established single-product,CI,Direct,Pre-Authorized Debit,530.15,0.128,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014634,C106735,New customers (first ~2 years),HDP,Direct,Credit Card,827.29,0.1265,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006226,C104414,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,1042.11,0.1259,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015727,C105424,"Multi-product, high value",HDP,Direct,Credit Card,911.13,0.1255,Recent complaint,Close the loop on the complaint before renewal
+P1006276,C101256,Established single-product,DI,Direct,Credit Card,727.65,0.1255,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009458,C100459,New customers (first ~2 years),HDP,Direct,Cheque/EFT,1402.95,0.1239,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010897,C107180,New customers (first ~2 years),HDP,Direct,Credit Card,1890.43,0.1235,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005753,C110352,New customers (first ~2 years),TERM10,Career Advisor,Credit Card,930.32,0.1234,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006421,C110038,New customers (first ~2 years),HDP,Direct,Credit Card,1006.59,0.1229,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009186,C101108,"Multi-product, high value",HDP,Direct,Credit Card,1353.43,0.1224,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012232,C101460,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,2191.21,0.1222,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001598,C106823,Established single-product,TERM10,Direct,Credit Card,104.32,0.1221,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004572,C100837,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,3217.1,0.121,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000601,C101780,Active health-plan claimants,HDP,Direct,Credit Card,2351.91,0.1199,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001121,C108795,Active health-plan claimants,HDP,Broker,Credit Card,3478.56,0.1195,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007909,C109433,New customers (first ~2 years),HDP,Direct,Credit Card,993.15,0.1191,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015542,C107235,"Multi-product, high value",CI,Direct,Credit Card,789.74,0.119,Recent complaint,Close the loop on the complaint before renewal
+P1003063,C109222,Active health-plan claimants,HDP,Direct,Credit Card,2588.1,0.1189,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002166,C104074,"Multi-product, high value",TERM10,Broker,Cheque/EFT,363.89,0.1189,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001321,C106819,"Multi-product, high value",HDP,Direct,Cheque/EFT,963.66,0.1184,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005525,C104862,Active health-plan claimants,HDP,Direct,Credit Card,2411.58,0.1181,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013929,C107776,New customers (first ~2 years),HDP,Direct,Credit Card,2262.7,0.1178,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009898,C103769,Active health-plan claimants,HDP,Direct,Credit Card,1577.67,0.1177,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005003,C106742,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2112.89,0.1161,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007094,C101797,Established single-product,HDP,Direct,Credit Card,1156.02,0.1157,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006248,C100533,New customers (first ~2 years),HDP,Direct,Credit Card,2027.4,0.1157,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007177,C102076,New customers (first ~2 years),DI,Direct,Credit Card,1987.81,0.1156,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010437,C109869,New customers (first ~2 years),DI,Direct,Cheque/EFT,2625.51,0.115,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011921,C100622,Established single-product,DI,Direct,Pre-Authorized Debit,1435.19,0.1145,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003643,C107602,Established single-product,HDP,Direct,Credit Card,1049.34,0.1142,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1001093,C107505,New customers (first ~2 years),HDP,Direct,Credit Card,1425.77,0.114,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009285,C107129,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1934.68,0.114,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004729,C101511,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2162.09,0.1133,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013681,C109409,Established single-product,DI,Direct,Credit Card,1189.24,0.1132,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010829,C108463,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1945.51,0.1132,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011972,C103081,New customers (first ~2 years),TERM10,Direct,Cheque/EFT,227.48,0.113,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005726,C100320,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1395.03,0.1125,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010090,C107215,New customers (first ~2 years),HDP,Direct,Cheque/EFT,2428.46,0.1124,Recent complaint,Close the loop on the complaint before renewal
+P1014358,C104155,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,1572.21,0.1117,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015213,C102891,New customers (first ~2 years),HDP,Direct,Credit Card,1953.69,0.1114,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005872,C101908,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1844.87,0.1114,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009557,C107235,"Multi-product, high value",HDP,Bank Partner,Credit Card,3178.22,0.1114,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011063,C111391,Active health-plan claimants,HDP,Career Advisor,Credit Card,4707.91,0.1113,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009703,C107562,New customers (first ~2 years),HDP,Direct,Cheque/EFT,2597.39,0.1112,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009781,C104637,"Multi-product, high value",DI,Direct,Credit Card,1800.41,0.1111,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016348,C102479,Active health-plan claimants,HDP,Direct,Credit Card,2889.33,0.1104,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014916,C100247,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,3645.48,0.1099,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003968,C108011,New customers (first ~2 years),DI,Career Advisor,Credit Card,1729.75,0.1098,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007972,C109814,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1377.4,0.1094,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007574,C104967,New customers (first ~2 years),DI,Bank Partner,Pre-Authorized Debit,2118.06,0.1089,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015343,C110697,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1890.4,0.1085,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002117,C103831,"Multi-product, high value",HDP,Direct,Credit Card,2639.87,0.1083,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015978,C104417,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1340.42,0.1082,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000680,C102404,Active health-plan claimants,HDP,Direct,Credit Card,1312.66,0.1081,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002466,C111999,Active health-plan claimants,HDP,Direct,Credit Card,2907.23,0.108,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011687,C106951,New customers (first ~2 years),HDP,Direct,Credit Card,1569.47,0.1078,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009674,C109630,Active health-plan claimants,HDP,Direct,Credit Card,964.61,0.1076,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1002407,C107983,Active health-plan claimants,HDP,Broker,Credit Card,3336.75,0.1074,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000991,C109001,New customers (first ~2 years),HDP,Direct,Credit Card,1332.32,0.1072,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011347,C108835,Active health-plan claimants,HDP,Direct,Credit Card,2166.48,0.1068,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001884,C101930,Active health-plan claimants,HDP,Broker,Credit Card,2610.76,0.1068,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012418,C103718,New customers (first ~2 years),HDP,Direct,Credit Card,1358.8,0.1066,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008738,C110827,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2277.27,0.1065,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003929,C105039,New customers (first ~2 years),HDP,Broker,Cheque/EFT,1954.82,0.1063,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013960,C100172,Active health-plan claimants,HDP,Bank Partner,Credit Card,1257.64,0.1063,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006708,C105629,Established single-product,TERM20,Direct,Credit Card,192.48,0.1063,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012703,C108173,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1359.13,0.1059,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003070,C107041,Active health-plan claimants,HDP,Broker,Credit Card,3200.51,0.1055,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000809,C109497,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1274.91,0.1051,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004826,C104909,New customers (first ~2 years),DI,Direct,Credit Card,1607.53,0.1051,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004104,C106369,"Multi-product, high value",CI,Unknown,Cheque/EFT,8291.61,0.1048,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004848,C107458,Active health-plan claimants,HDP,Career Advisor,Credit Card,1336.49,0.1046,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006596,C100019,Active health-plan claimants,HDP,Direct,Credit Card,1293.13,0.1044,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001048,C100091,"Multi-product, high value",TERM20,Bank Partner,Credit Card,348.21,0.1044,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000712,C106048,Active health-plan claimants,HDP,Direct,Credit Card,1412.24,0.1042,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1012774,C110249,Active health-plan claimants,HDP,Direct,Credit Card,1742.07,0.104,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004838,C107819,New customers (first ~2 years),TERM10,Direct,Credit Card,497.97,0.1039,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010655,C103220,Established single-product,HDP,Direct,Credit Card,2108.7,0.1037,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001276,C109244,New customers (first ~2 years),TERM10,Broker,Pre-Authorized Debit,84.66,0.1037,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014381,C107913,Active health-plan claimants,HDP,Career Advisor,Credit Card,1731.24,0.1031,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009344,C103502,Active health-plan claimants,HDP,Career Advisor,Credit Card,3517.11,0.1029,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012026,C111024,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1733.53,0.1029,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011330,C101102,Active health-plan claimants,TERM20,Direct,Pre-Authorized Debit,133.65,0.1023,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011160,C110845,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1589.69,0.1023,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002178,C104419,New customers (first ~2 years),HDP,Direct,Credit Card,1563.57,0.1022,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003470,C106027,Active health-plan claimants,HDP,Direct,Credit Card,1614.08,0.1021,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000360,C102371,"Multi-product, high value",TERM10,Direct,Credit Card,4073.64,0.1018,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006346,C106804,Established single-product,UL,Career Advisor,Cheque/EFT,2015.18,0.1016,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006413,C102616,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1405.73,0.1013,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002433,C105641,New customers (first ~2 years),TERM20,Direct,Credit Card,234.31,0.101,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009832,C110095,Established single-product,TERM10,Direct,Credit Card,51.87,0.1009,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015871,C110594,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,1050.44,0.1008,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012435,C100420,Active health-plan claimants,HDP,Direct,Credit Card,2816.86,0.1005,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000757,C111166,"Multi-product, high value",HDP,Broker,Credit Card,2762.69,0.1005,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000346,C107718,Active health-plan claimants,HDP,Direct,Credit Card,932.37,0.1004,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008348,C110396,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2919.12,0.1004,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004268,C100654,"Multi-product, high value",DI,Career Advisor,Credit Card,1453.81,0.1002,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015296,C110577,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1168.87,0.1002,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011765,C111820,New customers (first ~2 years),TERM20,Career Advisor,Credit Card,2931.12,0.1,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003892,C109669,Active health-plan claimants,HDP,Unknown,Pre-Authorized Debit,6838.92,0.0998,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015148,C106110,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,8286.63,0.0996,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001562,C104820,Active health-plan claimants,HDP,Direct,Credit Card,3144.72,0.0996,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1016253,C104416,New customers (first ~2 years),HDP,Broker,Credit Card,1296.32,0.0995,Recent complaint,Close the loop on the complaint before renewal
+P1015873,C106376,New customers (first ~2 years),HDP,Direct,Credit Card,1690.94,0.0994,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002740,C108923,Active health-plan claimants,HDP,Direct,Credit Card,1595.47,0.0994,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005201,C111615,Established single-product,TERM20,Direct,Credit Card,73.64,0.0994,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008496,C102326,Established single-product,HDP,Direct,Cheque/EFT,1564.77,0.0993,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007553,C104532,Active health-plan claimants,HDP,Bank Partner,Credit Card,1860.14,0.0991,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013884,C103867,New customers (first ~2 years),HDP,Direct,Credit Card,1338.3,0.0989,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007679,C102197,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1601.68,0.0989,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003116,C105345,New customers (first ~2 years),HDP,Direct,Cheque/EFT,1354.02,0.0987,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1013581,C104950,Active health-plan claimants,HDP,Career Advisor,Credit Card,2033.42,0.0987,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001725,C104995,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2937.2,0.0986,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003028,C109922,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2955.01,0.0986,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002762,C108027,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2012.85,0.0985,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000514,C108078,Established single-product,TERM20,Direct,Cheque/EFT,343.09,0.0983,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001459,C101409,"Multi-product, high value",HDP,Broker,Credit Card,2862.78,0.0983,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002284,C107907,Active health-plan claimants,HDP,Direct,Cheque/EFT,1123.25,0.0982,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009581,C111299,New customers (first ~2 years),CI,Direct,Credit Card,6041.95,0.0981,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015380,C110278,"Multi-product, high value",DI,Direct,Credit Card,1958.42,0.0981,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002723,C111460,Active health-plan claimants,HDP,Career Advisor,Credit Card,3936.57,0.098,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012665,C105833,New customers (first ~2 years),HDP,Direct,Credit Card,1101.85,0.098,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012144,C106456,Established single-product,TERM10,Direct,Credit Card,140.01,0.0979,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008692,C110874,New customers (first ~2 years),HDP,Direct,Credit Card,2940.13,0.0979,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013931,C104256,"Multi-product, high value",HDP,Direct,Credit Card,2919.99,0.0979,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008474,C103668,New customers (first ~2 years),HDP,Direct,Credit Card,1628.81,0.0978,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1000080,C102348,Active health-plan claimants,HDP,Direct,Credit Card,1513.8,0.0978,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010663,C100103,"Multi-product, high value",HDP,Bank Partner,Cheque/EFT,1534.49,0.0978,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004697,C107930,"Multi-product, high value",TERM10,Direct,Credit Card,52.1,0.0974,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002225,C111647,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1149.22,0.0974,Recent complaint,Close the loop on the complaint before renewal
+P1009668,C107063,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2065.13,0.0973,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016426,C110354,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,3152.25,0.0973,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010248,C106508,Active health-plan claimants,HDP,Direct,Credit Card,2835.36,0.0972,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1007955,C109971,New customers (first ~2 years),HDP,Direct,Credit Card,1085.81,0.0971,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011254,C102134,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1592.92,0.0969,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013063,C103054,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1829.11,0.0968,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015537,C109511,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1555.0,0.0968,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005430,C110110,Active health-plan claimants,HDP,Direct,Credit Card,2807.11,0.0965,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003249,C108954,Active health-plan claimants,HDP,Unknown,Pre-Authorized Debit,1580.15,0.0965,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002660,C105173,Established single-product,HDP,Direct,Credit Card,1334.54,0.0962,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004450,C109834,Active health-plan claimants,HDP,Broker,Cheque/EFT,2093.22,0.096,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002135,C103432,"Multi-product, high value",HDP,Direct,Credit Card,3957.23,0.096,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015335,C108601,New customers (first ~2 years),DI,Career Advisor,Credit Card,1850.12,0.0957,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007712,C101192,New customers (first ~2 years),HDP,Bank Partner,Credit Card,1093.16,0.0957,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1013437,C108273,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2209.36,0.0957,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002353,C102373,Established single-product,CI,Broker,Pre-Authorized Debit,343.75,0.0955,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012040,C101969,Active health-plan claimants,HDP,Direct,Credit Card,2312.5,0.0952,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000217,C106875,Established single-product,HDP,Broker,Credit Card,2625.03,0.0952,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001474,C108604,Active health-plan claimants,HDP,Bank Partner,Credit Card,3309.09,0.095,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008921,C102911,Established single-product,HDP,Bank Partner,Credit Card,2998.45,0.095,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000828,C103295,"Multi-product, high value",HDP,Broker,Credit Card,1528.1,0.095,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014946,C106713,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1441.92,0.095,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005334,C106171,"Multi-product, high value",TERM10,Broker,Credit Card,503.23,0.0948,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001561,C111682,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,1104.94,0.0947,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016081,C105979,New customers (first ~2 years),DI,Broker,Credit Card,2285.83,0.0946,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012187,C111320,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,2915.62,0.0945,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011089,C104787,Established single-product,TERM20,Direct,Cheque/EFT,188.36,0.0945,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007452,C108425,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1626.62,0.0944,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009552,C111966,Active health-plan claimants,HDP,Direct,Cheque/EFT,1593.73,0.0944,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009945,C108466,Active health-plan claimants,HDP,Direct,Credit Card,3581.97,0.0944,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012897,C107606,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,3806.87,0.0943,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009565,C104701,Established single-product,TERM10,Broker,Pre-Authorized Debit,231.12,0.0942,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011429,C110754,"Multi-product, high value",DI,Unknown,Credit Card,1990.31,0.0942,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006770,C105630,Established single-product,HDP,Broker,Credit Card,2946.7,0.094,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002457,C110902,New customers (first ~2 years),DI,Direct,Credit Card,937.97,0.0938,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012629,C101897,"Multi-product, high value",HDP,Broker,Credit Card,1890.87,0.0937,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001358,C110738,New customers (first ~2 years),HDP,Bank Partner,Cheque/EFT,1223.68,0.0937,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1010917,C106691,New customers (first ~2 years),HDP,Broker,Cheque/EFT,1471.04,0.0934,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001344,C101862,Active health-plan claimants,HDP,Bank Partner,Cheque/EFT,4678.17,0.0934,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000449,C100062,New customers (first ~2 years),HDP,Direct,Credit Card,2363.4,0.0934,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002935,C108068,"Multi-product, high value",CI,Broker,Credit Card,5186.29,0.0933,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003496,C108585,Active health-plan claimants,HDP,Direct,Credit Card,1190.14,0.0933,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1012354,C102198,"Multi-product, high value",HDP,Direct,Credit Card,1999.65,0.0933,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003130,C102040,New customers (first ~2 years),CI,Direct,Credit Card,885.98,0.0932,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008849,C107205,"Multi-product, high value",HDP,Broker,Credit Card,5597.81,0.0932,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005711,C103680,New customers (first ~2 years),DI,Broker,Pre-Authorized Debit,1181.2,0.0931,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008289,C106090,"Multi-product, high value",HDP,Direct,Credit Card,2527.18,0.093,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015736,C100176,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2113.43,0.0928,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015289,C106232,Active health-plan claimants,HDP,Direct,Credit Card,2216.85,0.0927,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006316,C106042,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,3045.53,0.0926,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010173,C111771,New customers (first ~2 years),HDP,Direct,Credit Card,1323.25,0.0926,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014286,C100036,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,2066.05,0.0922,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001427,C103795,Established single-product,TERM10,Direct,Credit Card,749.38,0.0921,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005669,C100777,Active health-plan claimants,HDP,Direct,Credit Card,1749.16,0.092,Profile (channel / payment / product mix),Advisor courtesy call
+P1006140,C111597,Active health-plan claimants,HDP,Direct,Credit Card,2690.24,0.0919,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000687,C108586,New customers (first ~2 years),HDP,Broker,Credit Card,1867.79,0.0918,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011532,C106706,Active health-plan claimants,HDP,Direct,Credit Card,2481.47,0.0917,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1009025,C100109,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1474.88,0.0916,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012406,C104952,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1081.31,0.0915,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006078,C102788,"Multi-product, high value",HDP,Broker,Credit Card,2044.6,0.0914,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012679,C105259,Active health-plan claimants,HDP,Direct,Cheque/EFT,1625.78,0.0914,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000521,C106534,Active health-plan claimants,HDP,Direct,Credit Card,2268.17,0.0914,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010452,C104200,"Multi-product, high value",HDP,Bank Partner,Credit Card,2544.75,0.0914,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008087,C102569,Active health-plan claimants,HDP,Direct,Credit Card,1400.45,0.0912,Profile (channel / payment / product mix),Advisor courtesy call
+P1005383,C100008,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1258.56,0.0912,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005694,C107537,Established single-product,TERM10,Bank Partner,Credit Card,76.11,0.0912,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010392,C106416,Active health-plan claimants,HDP,Bank Partner,Credit Card,1661.61,0.0912,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005124,C111417,Established single-product,HDP,Bank Partner,Cheque/EFT,2064.79,0.0912,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006519,C111780,New customers (first ~2 years),HDP,Direct,Credit Card,2815.76,0.0911,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1014411,C106924,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2455.54,0.0911,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009363,C108422,Active health-plan claimants,TERM10,Direct,Credit Card,1675.75,0.091,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007147,C107840,Established single-product,HDP,Broker,Pre-Authorized Debit,2190.47,0.091,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008835,C105792,Established single-product,CI,Career Advisor,Cheque/EFT,3529.58,0.0908,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002649,C107641,"Multi-product, high value",HDP,Broker,Credit Card,2804.36,0.0907,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012792,C109736,New customers (first ~2 years),HDP,Direct,Credit Card,1620.22,0.0907,Profile (channel / payment / product mix),Advisor courtesy call
+P1001320,C105503,Active health-plan claimants,HDP,Bank Partner,Cheque/EFT,3451.97,0.0907,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006857,C102586,Established single-product,TERM10,Bank Partner,Credit Card,43.44,0.0905,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004365,C105146,Active health-plan claimants,HDP,Bank Partner,Credit Card,2939.94,0.0904,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013927,C102962,Active health-plan claimants,HDP,Direct,Credit Card,2883.06,0.0903,Profile (channel / payment / product mix),Advisor courtesy call
+P1004580,C106575,New customers (first ~2 years),DI,Direct,Credit Card,1544.47,0.0901,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015993,C108699,"Multi-product, high value",DI,Direct,Credit Card,2601.81,0.09,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010693,C102466,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,1722.33,0.09,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005523,C105742,Active health-plan claimants,HDP,Direct,Credit Card,3277.14,0.0899,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014713,C104530,New customers (first ~2 years),TERM20,Broker,Pre-Authorized Debit,545.43,0.0898,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006560,C108529,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,2078.53,0.0897,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011890,C100113,Active health-plan claimants,TERM10,Career Advisor,Cheque/EFT,41.76,0.0897,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005861,C108149,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,901.14,0.0896,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003190,C109359,Established single-product,DI,Direct,Credit Card,1935.85,0.0895,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015382,C103517,Active health-plan claimants,HDP,Career Advisor,Credit Card,1115.03,0.0895,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011930,C103378,New customers (first ~2 years),HDP,Direct,Credit Card,1549.66,0.0893,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000992,C110314,New customers (first ~2 years),HDP,Bank Partner,Credit Card,1840.43,0.0891,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012948,C109815,"Multi-product, high value",HDP,Career Advisor,Credit Card,2867.1,0.089,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002889,C104771,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1798.96,0.0888,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1015589,C111678,Active health-plan claimants,HDP,Career Advisor,Credit Card,3293.85,0.0887,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015012,C108532,"Multi-product, high value",TERM20,Direct,Cheque/EFT,207.03,0.0886,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010735,C110616,New customers (first ~2 years),HDP,Bank Partner,Credit Card,2544.04,0.0886,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1010151,C103036,New customers (first ~2 years),DI,Direct,Credit Card,895.58,0.0884,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015028,C104632,Active health-plan claimants,HDP,Direct,Credit Card,1332.69,0.0884,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010232,C107456,New customers (first ~2 years),HDP,Broker,Cheque/EFT,1307.83,0.0883,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010533,C109923,Active health-plan claimants,HDP,Broker,Credit Card,2974.71,0.0883,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003804,C109081,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1186.92,0.0882,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011671,C111368,New customers (first ~2 years),HDP,Direct,Credit Card,2419.69,0.0882,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008335,C101172,"Multi-product, high value",HDP,Direct,Credit Card,1755.32,0.0882,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009430,C111530,Active health-plan claimants,HDP,Direct,Credit Card,2348.12,0.088,Recent complaint,Close the loop on the complaint before renewal
+P1001275,C104569,"Multi-product, high value",TERM20,Direct,Credit Card,932.79,0.0876,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012763,C100260,New customers (first ~2 years),TERM20,Bank Partner,Cheque/EFT,133.86,0.0875,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015636,C107977,New customers (first ~2 years),TERM10,Broker,Pre-Authorized Debit,2306.64,0.0875,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005194,C109329,Active health-plan claimants,HDP,Direct,Credit Card,3627.04,0.0875,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006431,C109218,"Multi-product, high value",HDP,Direct,Credit Card,1873.69,0.0874,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006640,C103204,"Multi-product, high value",DI,Broker,Cheque/EFT,2426.07,0.0872,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003392,C104297,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,3001.32,0.0872,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008873,C105774,New customers (first ~2 years),DI,Direct,Credit Card,829.72,0.0871,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007252,C102570,Active health-plan claimants,DI,Career Advisor,Credit Card,1654.43,0.087,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008632,C109251,Active health-plan claimants,HDP,Direct,Credit Card,1949.56,0.0869,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004058,C107572,New customers (first ~2 years),HDP,Bank Partner,Credit Card,2668.95,0.0866,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000717,C105984,Active health-plan claimants,HDP,Direct,Credit Card,1574.7,0.0866,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008682,C101651,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,616.43,0.0864,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001424,C103023,Established single-product,HDP,Direct,Cheque/EFT,1718.02,0.0863,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1005725,C109262,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,979.62,0.086,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005680,C100715,New customers (first ~2 years),HDP,Direct,Credit Card,1515.27,0.0859,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003282,C103429,New customers (first ~2 years),TERM10,Direct,Pre-Authorized Debit,349.94,0.0858,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008541,C106898,New customers (first ~2 years),HDP,Direct,Cheque/EFT,1803.05,0.0858,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005988,C103574,Established single-product,HDP,Direct,Credit Card,1168.59,0.0858,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013123,C104391,Active health-plan claimants,HDP,Direct,Cheque/EFT,1819.11,0.0857,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1002271,C110379,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,3528.68,0.0857,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006444,C105909,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,910.47,0.0856,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004199,C110390,New customers (first ~2 years),DI,Direct,Credit Card,1228.81,0.0856,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003911,C100001,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2248.49,0.0855,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010865,C104425,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1319.56,0.0854,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010662,C104074,"Multi-product, high value",CI,Broker,Credit Card,1897.96,0.0853,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004049,C101151,Active health-plan claimants,HDP,Broker,Cheque/EFT,3094.14,0.0853,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010788,C105387,"Multi-product, high value",HDP,Career Advisor,Credit Card,4714.33,0.0851,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013948,C104497,New customers (first ~2 years),HDP,Broker,Credit Card,2067.2,0.0848,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005029,C101561,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2182.15,0.0847,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011327,C109859,New customers (first ~2 years),DI,Direct,Cheque/EFT,1792.02,0.0846,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015610,C108681,"Multi-product, high value",HDP,Direct,Credit Card,2025.96,0.0844,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012986,C108138,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1847.03,0.0843,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006816,C108917,"Multi-product, high value",TERM10,Career Advisor,Cheque/EFT,391.13,0.0843,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010728,C100634,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1828.51,0.0843,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002619,C102919,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1649.29,0.0842,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000613,C105705,Active health-plan claimants,HDP,Broker,Cheque/EFT,2044.22,0.0841,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013513,C103445,Active health-plan claimants,HDP,Direct,Credit Card,4478.78,0.0841,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1015530,C100113,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1550.24,0.0839,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011872,C111288,Active health-plan claimants,HDP,Career Advisor,Credit Card,1180.88,0.0838,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001731,C110988,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1275.64,0.0836,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008405,C111726,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2401.55,0.0835,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014110,C110261,Established single-product,TERM10,Direct,Cheque/EFT,616.98,0.0835,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012017,C106892,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,2491.8,0.0834,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012690,C102671,"Multi-product, high value",TERM10,Direct,Credit Card,391.05,0.0834,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004497,C111982,"Multi-product, high value",HDP,Direct,Credit Card,2269.39,0.0834,Profile (channel / payment / product mix),Advisor courtesy call
+P1006503,C105811,Active health-plan claimants,HDP,Direct,Cheque/EFT,3198.89,0.0832,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008100,C109115,Established single-product,CI,Career Advisor,Pre-Authorized Debit,1508.42,0.0832,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003554,C111775,New customers (first ~2 years),DI,Bank Partner,Pre-Authorized Debit,1578.17,0.0831,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010172,C106187,Active health-plan claimants,HDP,Bank Partner,Credit Card,1490.98,0.0831,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003971,C106016,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2110.24,0.0831,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013302,C100031,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,1365.01,0.0831,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008049,C107483,Active health-plan claimants,HDP,Direct,Credit Card,5349.48,0.0829,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007607,C106105,New customers (first ~2 years),DI,Broker,Credit Card,1670.09,0.0828,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006050,C109615,Established single-product,TERM20,Bank Partner,Pre-Authorized Debit,66.33,0.0825,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007518,C105822,New customers (first ~2 years),TERM10,Broker,Cheque/EFT,184.26,0.0825,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001551,C108299,New customers (first ~2 years),DI,Direct,Credit Card,811.16,0.0825,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1001697,C101422,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,1267.13,0.0824,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013711,C108872,Active health-plan claimants,HDP,Direct,Credit Card,2418.06,0.0824,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014059,C106876,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1851.14,0.0824,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016323,C110494,"Multi-product, high value",DI,Direct,Credit Card,847.43,0.0824,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009983,C110277,New customers (first ~2 years),HDP,Direct,Credit Card,1983.86,0.0823,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010999,C109926,Active health-plan claimants,HDP,Broker,Credit Card,2630.05,0.0823,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008615,C108624,New customers (first ~2 years),HDP,Bank Partner,Credit Card,1902.63,0.0822,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012915,C109190,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,3252.18,0.0822,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000429,C107489,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1699.56,0.0822,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016313,C101631,Active health-plan claimants,HDP,Broker,Credit Card,2184.6,0.0822,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1006443,C107623,New customers (first ~2 years),CI,Direct,Credit Card,702.77,0.0821,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006984,C110957,"Multi-product, high value",HDP,Direct,Credit Card,3906.07,0.0821,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1014685,C111910,Active health-plan claimants,HDP,Direct,Credit Card,1729.02,0.0821,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002368,C106306,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1295.54,0.0821,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007925,C109943,Active health-plan claimants,HDP,Direct,Credit Card,3078.92,0.0821,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003858,C100206,Active health-plan claimants,TERM20,Direct,Cheque/EFT,1031.91,0.082,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009513,C103254,Active health-plan claimants,HDP,Broker,Credit Card,2377.38,0.082,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005896,C102342,Active health-plan claimants,HDP,Broker,Credit Card,4562.72,0.0818,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014251,C106900,Active health-plan claimants,HDP,Career Advisor,Credit Card,1169.15,0.0817,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011612,C104277,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2748.61,0.0816,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011986,C104012,New customers (first ~2 years),CI,Broker,Cheque/EFT,2238.88,0.0815,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012862,C106459,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,990.07,0.0815,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001132,C108380,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2142.23,0.0815,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004707,C104307,Established single-product,TERM10,Direct,Credit Card,427.52,0.0815,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011667,C109793,"Multi-product, high value",TERM10,Bank Partner,Credit Card,252.64,0.0815,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009627,C108598,Active health-plan claimants,HDP,Bank Partner,Cheque/EFT,2610.36,0.0814,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003217,C108762,Active health-plan claimants,HDP,Direct,Credit Card,1259.21,0.0814,Profile (channel / payment / product mix),Advisor courtesy call
+P1003615,C101931,New customers (first ~2 years),DI,Bank Partner,Credit Card,1224.62,0.0814,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001254,C108385,New customers (first ~2 years),DI,Direct,Credit Card,1069.58,0.0813,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011430,C111372,Active health-plan claimants,HDP,Direct,Credit Card,6019.55,0.0813,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008028,C109161,Active health-plan claimants,HDP,Broker,Credit Card,3002.42,0.0813,Recent complaint,Close the loop on the complaint before renewal
+P1006148,C109939,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1725.93,0.0813,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003279,C109821,Active health-plan claimants,HDP,Direct,Credit Card,3786.02,0.0813,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1014602,C106913,Active health-plan claimants,HDP,Direct,Credit Card,1982.11,0.0813,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1016184,C109142,New customers (first ~2 years),CI,Direct,Credit Card,1898.74,0.0812,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005471,C108204,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2179.31,0.0811,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006804,C107506,Active health-plan claimants,HDP,Broker,Credit Card,1488.09,0.081,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1014708,C104869,Active health-plan claimants,HDP,Broker,Cheque/EFT,2373.33,0.0809,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013957,C102103,New customers (first ~2 years),TERM10,Direct,Credit Card,3153.33,0.0808,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008917,C106280,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,1259.41,0.0808,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1000959,C110075,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1438.75,0.0806,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007858,C105998,"Multi-product, high value",HDP,Direct,Credit Card,3562.16,0.0805,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012446,C104736,Active health-plan claimants,HDP,Career Advisor,Credit Card,1649.9,0.0805,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007421,C110192,Active health-plan claimants,HDP,Bank Partner,Credit Card,2582.84,0.0805,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005385,C111586,Active health-plan claimants,TERM10,Direct,Credit Card,347.19,0.0804,Recent complaint,Close the loop on the complaint before renewal
+P1010419,C108156,New customers (first ~2 years),HDP,Broker,Credit Card,1633.51,0.0804,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006828,C109187,Established single-product,TERM20,Direct,Credit Card,367.49,0.0804,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004981,C107878,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1293.68,0.0804,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015495,C107972,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1347.88,0.0804,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006891,C103127,Active health-plan claimants,HDP,Direct,Credit Card,2874.58,0.0804,Profile (channel / payment / product mix),Advisor courtesy call
+P1005049,C109577,"Multi-product, high value",TERM10,Direct,Pre-Authorized Debit,1072.08,0.0803,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007030,C101902,Established single-product,HDP,Broker,Cheque/EFT,1432.46,0.0802,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012054,C102878,Active health-plan claimants,HDP,Direct,Cheque/EFT,4045.76,0.08,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014111,C109941,Active health-plan claimants,HDP,Broker,Credit Card,1144.4,0.08,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015625,C110881,New customers (first ~2 years),TERM10,Direct,Credit Card,67.5,0.08,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1014018,C106597,Established single-product,HDP,Direct,Credit Card,2020.6,0.08,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1000910,C108217,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1799.13,0.0799,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1001257,C104348,"Multi-product, high value",HDP,Direct,Credit Card,1434.82,0.0799,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005132,C101840,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1081.84,0.0798,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013141,C101617,Established single-product,DI,Broker,Credit Card,741.53,0.0798,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005718,C105489,New customers (first ~2 years),TERM20,Bank Partner,Credit Card,553.9,0.0797,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004030,C108812,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2233.84,0.0797,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004708,C101866,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1231.22,0.0797,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1006789,C102812,New customers (first ~2 years),TERM10,Bank Partner,Cheque/EFT,875.22,0.0797,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007899,C109000,"Multi-product, high value",HDP,Direct,Credit Card,1357.34,0.0796,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004998,C107482,New customers (first ~2 years),HDP,Broker,Credit Card,1606.65,0.0796,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015535,C101307,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1095.87,0.0796,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1001177,C107591,Active health-plan claimants,HDP,Career Advisor,Credit Card,1829.3,0.0796,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014582,C109479,New customers (first ~2 years),TERM10,Bank Partner,Cheque/EFT,1561.5,0.0796,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002338,C104197,Established single-product,DI,Broker,Credit Card,823.69,0.0795,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009701,C104604,Active health-plan claimants,HDP,Bank Partner,Cheque/EFT,2676.05,0.0795,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006849,C100491,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2077.45,0.0794,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1012795,C110368,Active health-plan claimants,HDP,Broker,Credit Card,1796.0,0.0794,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007271,C100956,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2769.2,0.0794,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012886,C102185,"Multi-product, high value",HDP,Broker,Credit Card,1935.73,0.0794,Recent complaint,Close the loop on the complaint before renewal
+P1013582,C100197,"Multi-product, high value",HDP,Broker,Cheque/EFT,2769.76,0.0794,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010691,C108072,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1241.69,0.0793,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003779,C107992,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1502.74,0.0792,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013471,C109168,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2017.19,0.0792,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014233,C102462,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1809.59,0.079,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1008300,C107276,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,998.31,0.0789,Profile (channel / payment / product mix),Advisor courtesy call
+P1002643,C106253,Active health-plan claimants,HDP,Bank Partner,Credit Card,2194.52,0.0789,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1014760,C111025,New customers (first ~2 years),DI,Direct,Credit Card,1651.59,0.0789,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007545,C106519,Established single-product,HDP,Broker,Pre-Authorized Debit,3660.7,0.0788,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007423,C109883,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,2534.72,0.0787,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006244,C107258,Established single-product,HDP,Career Advisor,Pre-Authorized Debit,3726.3,0.0786,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006129,C101294,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1734.51,0.0786,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000855,C109031,New customers (first ~2 years),CI,Career Advisor,Credit Card,852.46,0.0785,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008566,C102037,New customers (first ~2 years),DI,Direct,Credit Card,623.32,0.0785,Profile (channel / payment / product mix),Advisor courtesy call
+P1002516,C111967,Active health-plan claimants,HDP,Bank Partner,Credit Card,3439.04,0.0785,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015509,C110405,New customers (first ~2 years),HDP,Broker,Credit Card,1546.9,0.0784,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004631,C100840,New customers (first ~2 years),HDP,Broker,Credit Card,2473.12,0.0784,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004342,C111006,Active health-plan claimants,HDP,Broker,Credit Card,2688.93,0.0783,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003040,C107817,Established single-product,CI,Direct,Credit Card,2093.75,0.0783,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013133,C101187,Active health-plan claimants,HDP,Bank Partner,Credit Card,3103.04,0.0782,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000653,C101669,Established single-product,TERM10,Direct,Credit Card,4150.85,0.0782,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002924,C110284,New customers (first ~2 years),DI,Direct,Credit Card,1450.72,0.0782,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008501,C105549,Active health-plan claimants,HDP,Bank Partner,Credit Card,2291.17,0.0781,Recent complaint,Close the loop on the complaint before renewal
+P1016030,C103850,New customers (first ~2 years),DI,Direct,Cheque/EFT,1010.12,0.0781,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004779,C108392,Active health-plan claimants,HDP,Direct,Credit Card,2649.93,0.078,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001405,C106295,Established single-product,DI,Direct,Credit Card,1687.58,0.0779,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001007,C105575,Active health-plan claimants,HDP,Direct,Credit Card,3703.57,0.0778,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005157,C103589,Active health-plan claimants,HDP,Direct,Credit Card,2366.75,0.0778,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002136,C108166,"Multi-product, high value",HDP,Bank Partner,Cheque/EFT,1966.29,0.0777,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1011536,C107759,Active health-plan claimants,HDP,Direct,Credit Card,2254.57,0.0777,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002047,C105707,New customers (first ~2 years),HDP,Broker,Cheque/EFT,1230.48,0.0776,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009103,C106157,Established single-product,CI,Direct,Credit Card,687.76,0.0775,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009585,C104385,Active health-plan claimants,HDP,Bank Partner,Cheque/EFT,1743.32,0.0775,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010710,C105619,Active health-plan claimants,HDP,Broker,Credit Card,2646.48,0.0775,Recent complaint,Close the loop on the complaint before renewal
+P1009442,C103851,New customers (first ~2 years),DI,Direct,Credit Card,1613.66,0.0774,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1002606,C100534,Established single-product,CI,Bank Partner,Credit Card,3333.2,0.0774,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012875,C106138,Established single-product,HDP,Bank Partner,Credit Card,1846.75,0.0774,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003091,C101507,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,2658.32,0.0773,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004543,C101537,Active health-plan claimants,HDP,Bank Partner,Credit Card,1644.36,0.0773,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1001174,C100401,"Multi-product, high value",HDP,Career Advisor,Credit Card,3058.9,0.0773,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012523,C109256,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2830.71,0.0773,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009058,C101363,Established single-product,DI,Broker,Pre-Authorized Debit,2562.2,0.0772,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016264,C110002,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,1132.56,0.0772,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001110,C102299,New customers (first ~2 years),DI,Direct,Credit Card,2083.07,0.0771,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004393,C100330,Active health-plan claimants,HDP,Career Advisor,Credit Card,1560.87,0.0771,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013959,C103402,New customers (first ~2 years),HDP,Broker,Credit Card,1872.84,0.0771,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1001816,C104557,Active health-plan claimants,HDP,Bank Partner,Credit Card,1374.96,0.0769,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1005404,C105332,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1823.92,0.0767,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009320,C111679,New customers (first ~2 years),HDP,Broker,Credit Card,1832.1,0.0767,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008477,C105201,Active health-plan claimants,CI,Bank Partner,Credit Card,9264.64,0.0766,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005271,C100029,"Multi-product, high value",DI,Bank Partner,Credit Card,1651.45,0.0766,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006402,C111765,Established single-product,HDP,Career Advisor,Pre-Authorized Debit,2219.1,0.0766,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003204,C109429,"Multi-product, high value",TERM20,Bank Partner,Pre-Authorized Debit,529.48,0.0766,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013620,C105290,Active health-plan claimants,HDP,Career Advisor,Credit Card,2963.53,0.0766,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000164,C107660,New customers (first ~2 years),HDP,Broker,Credit Card,2471.53,0.0763,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000015,C103628,Established single-product,TERM20,Direct,Credit Card,220.31,0.0763,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000286,C101041,Active health-plan claimants,HDP,Direct,Credit Card,2522.51,0.0763,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015384,C109105,New customers (first ~2 years),HDP,Bank Partner,Credit Card,1243.21,0.0763,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007898,C100855,"Multi-product, high value",DI,Direct,Credit Card,1740.32,0.0762,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009673,C110533,Active health-plan claimants,HDP,Career Advisor,Credit Card,2080.53,0.0762,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009191,C101627,New customers (first ~2 years),CI,Direct,Credit Card,2458.78,0.0762,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1007863,C111340,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2364.17,0.0761,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000377,C108961,Established single-product,DI,Direct,Credit Card,1575.11,0.0761,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1003979,C103658,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2390.0,0.076,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000985,C110136,"Multi-product, high value",HDP,Bank Partner,Credit Card,1985.64,0.076,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012678,C110788,New customers (first ~2 years),HDP,Bank Partner,Credit Card,1726.59,0.0759,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1003596,C105712,New customers (first ~2 years),CI,Direct,Credit Card,1414.44,0.0759,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008217,C102961,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1287.37,0.0759,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006676,C109956,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1721.71,0.0758,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007696,C101059,Active health-plan claimants,HDP,Direct,Credit Card,5445.38,0.0758,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010453,C103247,Established single-product,TERM20,Broker,Credit Card,109.44,0.0758,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003695,C111019,"Multi-product, high value",TERM20,Direct,Credit Card,148.98,0.0758,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009869,C100684,Established single-product,DI,Direct,Pre-Authorized Debit,686.17,0.0757,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000858,C104322,New customers (first ~2 years),TERM20,Direct,Credit Card,344.54,0.0757,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1010929,C111300,"Multi-product, high value",CI,Direct,Credit Card,13068.83,0.0757,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013828,C107619,Active health-plan claimants,HDP,Broker,Credit Card,4074.43,0.0757,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014802,C103527,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1147.37,0.0757,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011375,C107549,Active health-plan claimants,HDP,Career Advisor,Credit Card,3512.32,0.0756,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011074,C111160,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2876.35,0.0756,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005211,C104333,New customers (first ~2 years),DI,Direct,Credit Card,2550.03,0.0756,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1002546,C105732,Established single-product,HDP,Broker,Pre-Authorized Debit,1209.63,0.0755,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008929,C109211,"Multi-product, high value",HDP,Direct,Credit Card,1408.73,0.0755,Profile (channel / payment / product mix),Advisor courtesy call
+P1001668,C109333,Active health-plan claimants,HDP,Broker,Credit Card,1409.77,0.0755,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010926,C101871,"Multi-product, high value",TERM20,Bank Partner,Credit Card,377.37,0.0755,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001662,C109032,Established single-product,CI,Bank Partner,Credit Card,462.89,0.0755,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014768,C111201,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,2128.8,0.0754,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009896,C107501,"Multi-product, high value",HDP,Direct,Credit Card,1237.35,0.0754,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001713,C109528,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,1646.39,0.0754,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004865,C110739,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,8821.7,0.0753,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000057,C108298,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2255.86,0.0753,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012958,C108605,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1460.07,0.0753,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008043,C102032,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2580.74,0.0752,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015034,C105726,Established single-product,HDP,Direct,Pre-Authorized Debit,1476.12,0.0752,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1002009,C104574,Established single-product,TERM20,Direct,Credit Card,1162.54,0.0751,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008933,C105937,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1948.48,0.0751,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1010805,C109046,Established single-product,HDP,Broker,Cheque/EFT,1044.18,0.0751,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002958,C103031,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,1946.82,0.0749,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014483,C103222,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1323.35,0.0749,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010130,C106687,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,3138.16,0.0748,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011474,C111697,"Multi-product, high value",DI,Direct,Credit Card,589.06,0.0747,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013540,C107580,"Multi-product, high value",HDP,Direct,Credit Card,1547.79,0.0747,Profile (channel / payment / product mix),Advisor courtesy call
+P1011035,C102398,Active health-plan claimants,HDP,Direct,Credit Card,1850.95,0.0747,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013347,C111620,Established single-product,CI,Direct,Cheque/EFT,2566.52,0.0746,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014277,C105478,Active health-plan claimants,HDP,Bank Partner,Credit Card,2524.23,0.0746,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012313,C105971,New customers (first ~2 years),HDP,Broker,Cheque/EFT,1236.44,0.0746,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003150,C105907,Established single-product,CI,Bank Partner,Cheque/EFT,218.77,0.0746,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006678,C111084,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,1951.32,0.0745,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004274,C107014,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2398.79,0.0744,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009421,C109097,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1385.17,0.0744,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002614,C106559,New customers (first ~2 years),DI,Direct,Credit Card,1194.53,0.0743,Profile (channel / payment / product mix),Advisor courtesy call
+P1012247,C107867,New customers (first ~2 years),HDP,Direct,Credit Card,1891.17,0.0743,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005051,C104062,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2572.59,0.0743,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008290,C105152,Established single-product,TERM20,Direct,Credit Card,303.95,0.0742,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1016223,C104215,Established single-product,DI,Career Advisor,Credit Card,786.39,0.0741,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008135,C110578,New customers (first ~2 years),DI,Direct,Credit Card,1733.85,0.074,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015602,C106275,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,1759.6,0.074,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012676,C109443,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1377.28,0.074,Recent complaint,Close the loop on the complaint before renewal
+P1000207,C102670,Active health-plan claimants,HDP,Broker,Credit Card,2542.85,0.074,Recent complaint,Close the loop on the complaint before renewal
+P1012621,C102527,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,1878.11,0.0739,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001587,C105522,New customers (first ~2 years),DI,Direct,Credit Card,2039.06,0.0739,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1002350,C104235,Established single-product,DI,Bank Partner,Credit Card,1491.32,0.0737,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003098,C101290,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,1770.4,0.0737,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010126,C111119,"Multi-product, high value",HDP,Career Advisor,Pre-Authorized Debit,3465.1,0.0735,Recent complaint,Close the loop on the complaint before renewal
+P1004295,C102296,New customers (first ~2 years),DI,Direct,Cheque/EFT,1718.44,0.0735,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009075,C107573,"Multi-product, high value",HDP,Direct,Credit Card,1686.28,0.0735,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012277,C104407,New customers (first ~2 years),HDP,Direct,Credit Card,3163.43,0.0734,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1014162,C105509,New customers (first ~2 years),HDP,Broker,Credit Card,2708.79,0.0734,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015154,C109548,"Multi-product, high value",HDP,Direct,Credit Card,3390.76,0.0733,Profile (channel / payment / product mix),Advisor courtesy call
+P1009525,C104053,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2352.85,0.0733,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011624,C108101,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2483.27,0.0732,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013542,C109608,Established single-product,TERM10,Career Advisor,Credit Card,97.0,0.0732,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012540,C100757,New customers (first ~2 years),CI,Direct,Credit Card,1230.2,0.0732,Recent complaint,Close the loop on the complaint before renewal
+P1005551,C110279,Established single-product,DI,Direct,Credit Card,4009.11,0.0731,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001018,C106319,New customers (first ~2 years),CI,Direct,Credit Card,763.32,0.0731,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012010,C109498,"Multi-product, high value",HDP,Career Advisor,Pre-Authorized Debit,1706.71,0.073,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011219,C106831,Established single-product,CI,Broker,Pre-Authorized Debit,526.44,0.0729,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003290,C102273,Active health-plan claimants,HDP,Broker,Credit Card,1643.94,0.0729,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000275,C103281,New customers (first ~2 years),TERM10,Career Advisor,Cheque/EFT,180.07,0.0728,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009314,C107423,Active health-plan claimants,HDP,Direct,Credit Card,3174.2,0.0727,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1003908,C110222,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,3725.34,0.0727,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011242,C105353,New customers (first ~2 years),HDP,Broker,Credit Card,1350.7,0.0727,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010702,C110306,Established single-product,DI,Broker,Cheque/EFT,2188.29,0.0726,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003662,C107932,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2063.22,0.0726,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000116,C111948,Established single-product,DI,Direct,Credit Card,1178.36,0.0726,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000716,C100160,"Multi-product, high value",DI,Broker,Pre-Authorized Debit,2384.23,0.0726,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004187,C102189,New customers (first ~2 years),DI,Direct,Credit Card,1250.18,0.0726,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011592,C100741,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,945.28,0.0726,Profile (channel / payment / product mix),Advisor courtesy call
+P1011269,C105502,Established single-product,TERM10,Direct,Credit Card,200.5,0.0725,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009812,C107951,Established single-product,TERM10,Direct,Credit Card,94.33,0.0724,Profile (channel / payment / product mix),Advisor courtesy call
+P1002969,C111778,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,2312.69,0.0724,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006452,C111461,Active health-plan claimants,HDP,Bank Partner,Credit Card,3221.61,0.0724,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008549,C111172,New customers (first ~2 years),TERM10,Direct,Credit Card,382.98,0.0723,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006456,C105695,Established single-product,DI,Direct,Credit Card,730.89,0.0722,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1005127,C109520,New customers (first ~2 years),CI,Direct,Credit Card,852.14,0.0722,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012178,C110238,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,3195.61,0.0722,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004441,C105473,New customers (first ~2 years),TERM20,Direct,Credit Card,63.33,0.0722,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012133,C101777,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1230.16,0.072,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1010073,C108510,Active health-plan claimants,HDP,Career Advisor,Credit Card,3194.01,0.072,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007749,C101490,Active health-plan claimants,HDP,Career Advisor,Credit Card,2468.13,0.0719,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1004022,C104940,Active health-plan claimants,HDP,Direct,Credit Card,5410.42,0.0718,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002570,C108980,Established single-product,TERM10,Direct,Pre-Authorized Debit,141.12,0.0717,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013984,C103394,"Multi-product, high value",HDP,Bank Partner,Pre-Authorized Debit,1576.59,0.0717,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000596,C111918,New customers (first ~2 years),HDP,Broker,Cheque/EFT,1534.6,0.0717,Profile (channel / payment / product mix),Advisor courtesy call
+P1010169,C107658,"Multi-product, high value",CI,Direct,Cheque/EFT,1626.1,0.0716,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005686,C101683,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1411.83,0.0716,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009868,C107425,New customers (first ~2 years),HDP,Bank Partner,Credit Card,2183.69,0.0715,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006232,C108846,Active health-plan claimants,HDP,Direct,Credit Card,2869.44,0.0715,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1006178,C104874,Established single-product,HDP,Broker,Pre-Authorized Debit,1973.07,0.0715,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014107,C100849,Active health-plan claimants,HDP,Direct,Credit Card,2145.79,0.0715,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1011760,C103460,Established single-product,DI,Bank Partner,Pre-Authorized Debit,659.38,0.0715,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011910,C110165,Established single-product,DI,Bank Partner,Credit Card,947.51,0.0714,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008396,C104627,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1317.81,0.0714,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1007874,C106927,Established single-product,TERM10,Direct,Credit Card,334.83,0.0714,Recent complaint,Close the loop on the complaint before renewal
+P1003486,C101622,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1220.65,0.0714,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008030,C101036,New customers (first ~2 years),TERM20,Direct,Credit Card,321.48,0.0714,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011112,C103615,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2044.44,0.0714,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004789,C110077,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1042.46,0.0713,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013539,C110863,"Multi-product, high value",HDP,Bank Partner,Cheque/EFT,1700.9,0.0713,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1014232,C109564,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2545.2,0.0712,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003701,C101652,Active health-plan claimants,HDP,Broker,Credit Card,1945.31,0.0712,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1016123,C109986,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1179.19,0.0712,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013915,C105479,Active health-plan claimants,HDP,Career Advisor,Credit Card,3895.45,0.0711,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003869,C101724,"Multi-product, high value",DI,Bank Partner,Credit Card,2198.78,0.0711,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014410,C103025,Established single-product,DI,Career Advisor,Credit Card,1913.23,0.071,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016210,C111526,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1701.83,0.0709,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009743,C102811,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1584.66,0.0709,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003810,C111983,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1695.92,0.0709,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008883,C109051,Established single-product,DI,Direct,Credit Card,1715.25,0.0709,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013943,C110756,"Multi-product, high value",HDP,Broker,Credit Card,2097.43,0.0709,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009332,C103458,Established single-product,HDP,Direct,Pre-Authorized Debit,1288.18,0.0708,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013357,C100280,Active health-plan claimants,HDP,Direct,Credit Card,1815.13,0.0708,Profile (channel / payment / product mix),Advisor courtesy call
+P1013297,C106030,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2305.33,0.0708,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014089,C110387,"Multi-product, high value",HDP,Direct,Credit Card,1527.39,0.0708,Profile (channel / payment / product mix),Advisor courtesy call
+P1006934,C107265,New customers (first ~2 years),TERM10,Direct,Credit Card,390.33,0.0708,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009140,C104493,Established single-product,DI,Direct,Credit Card,1312.16,0.0708,Profile (channel / payment / product mix),Advisor courtesy call
+P1014746,C101242,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1868.91,0.0707,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011183,C101663,Established single-product,CI,Direct,Credit Card,507.95,0.0707,Profile (channel / payment / product mix),Advisor courtesy call
+P1015456,C110624,Active health-plan claimants,HDP,Direct,Credit Card,3072.67,0.0707,Profile (channel / payment / product mix),Advisor courtesy call
+P1008048,C108894,Established single-product,TERM20,Bank Partner,Credit Card,404.26,0.0706,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007051,C104495,New customers (first ~2 years),CI,Direct,Cheque/EFT,527.06,0.0706,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014375,C110987,"Multi-product, high value",DI,Career Advisor,Pre-Authorized Debit,864.15,0.0706,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012673,C107393,New customers (first ~2 years),TERM10,Direct,Credit Card,223.39,0.0706,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013148,C101022,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1787.46,0.0706,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1013018,C102384,Active health-plan claimants,HDP,Broker,Credit Card,2730.2,0.0706,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1013072,C105985,Established single-product,TERM20,Direct,Credit Card,100.88,0.0706,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012539,C103232,Active health-plan claimants,HDP,Direct,Credit Card,2270.56,0.0705,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000056,C109983,Active health-plan claimants,HDP,Broker,Credit Card,1996.27,0.0705,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1015177,C104984,Established single-product,DI,Direct,Pre-Authorized Debit,1433.68,0.0705,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008243,C100173,"Multi-product, high value",DI,Career Advisor,Pre-Authorized Debit,1958.75,0.0704,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009264,C102181,New customers (first ~2 years),TERM10,Direct,Pre-Authorized Debit,794.29,0.0704,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013551,C110941,Active health-plan claimants,HDP,Career Advisor,Credit Card,2355.03,0.0704,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011446,C100838,New customers (first ~2 years),CI,Direct,Credit Card,1092.57,0.0704,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013755,C103152,New customers (first ~2 years),TERM20,Direct,Credit Card,222.32,0.0703,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003731,C108974,"Multi-product, high value",HDP,Broker,Credit Card,1483.63,0.0703,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001258,C104597,Established single-product,DI,Bank Partner,Credit Card,2812.07,0.0703,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013312,C109265,Active health-plan claimants,TERM10,Broker,Credit Card,41.93,0.0702,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011697,C104236,Active health-plan claimants,HDP,Broker,Credit Card,2659.28,0.0702,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000679,C109324,Established single-product,TERM10,Direct,Credit Card,173.28,0.0701,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003437,C104793,"Multi-product, high value",TERM20,Bank Partner,Pre-Authorized Debit,610.82,0.0701,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009003,C103126,Active health-plan claimants,HDP,Direct,Credit Card,2216.64,0.07,Profile (channel / payment / product mix),Advisor courtesy call
+P1016292,C106012,Established single-product,DI,Broker,Credit Card,1473.0,0.07,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000969,C100490,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,2178.32,0.07,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000320,C101248,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,3173.11,0.07,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004256,C103779,New customers (first ~2 years),CI,Broker,Cheque/EFT,1818.08,0.07,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002397,C105527,"Multi-product, high value",HDP,Career Advisor,Pre-Authorized Debit,2893.9,0.0699,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002021,C108850,New customers (first ~2 years),TERM20,Direct,Credit Card,173.07,0.0699,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011398,C100690,New customers (first ~2 years),TERM10,Direct,Credit Card,203.38,0.0699,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009208,C108436,Established single-product,CI,Broker,Credit Card,1680.84,0.0698,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004080,C107909,Active health-plan claimants,HDP,Broker,Credit Card,2622.11,0.0698,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1007292,C100658,Active health-plan claimants,HDP,Bank Partner,Credit Card,4513.28,0.0698,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012268,C108090,Established single-product,DI,Bank Partner,Credit Card,1358.17,0.0697,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013346,C104221,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,2435.74,0.0697,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004882,C102393,New customers (first ~2 years),UL,Direct,Credit Card,8805.31,0.0697,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009273,C111875,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1616.09,0.0696,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009111,C106380,Active health-plan claimants,HDP,Direct,Credit Card,2055.71,0.0696,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002256,C107607,Active health-plan claimants,HDP,Broker,Credit Card,5715.76,0.0696,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012765,C102042,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1175.25,0.0695,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011346,C108570,Established single-product,TERM10,Direct,Credit Card,84.83,0.0695,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1003111,C106421,Established single-product,TERM10,Direct,Credit Card,312.18,0.0694,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008901,C103173,"Multi-product, high value",HDP,Direct,Credit Card,2108.08,0.0694,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005717,C102089,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1321.64,0.0693,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004018,C102360,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1973.19,0.0693,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003914,C100666,New customers (first ~2 years),CI,Career Advisor,Pre-Authorized Debit,542.61,0.0693,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014572,C109573,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2196.07,0.0693,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001701,C103239,Active health-plan claimants,HDP,Career Advisor,Credit Card,2034.39,0.0692,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007212,C111956,Active health-plan claimants,HDP,Broker,Credit Card,2782.11,0.0692,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005079,C100650,Established single-product,DI,Bank Partner,Credit Card,1927.76,0.0692,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014364,C107062,Active health-plan claimants,HDP,Broker,Credit Card,1949.83,0.0692,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1006965,C106692,Established single-product,TERM10,Direct,Pre-Authorized Debit,370.36,0.0692,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009702,C102139,Established single-product,TERM10,Bank Partner,Pre-Authorized Debit,82.06,0.0692,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005091,C103071,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1551.06,0.0692,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005662,C101670,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2348.23,0.0691,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003565,C107202,"Multi-product, high value",HDP,Bank Partner,Cheque/EFT,1258.47,0.0691,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1012004,C104281,Established single-product,DI,Direct,Credit Card,1754.84,0.069,Profile (channel / payment / product mix),Advisor courtesy call
+P1002101,C107900,Established single-product,DI,Direct,Credit Card,634.31,0.069,Profile (channel / payment / product mix),Advisor courtesy call
+P1015421,C102924,Active health-plan claimants,HDP,Broker,Credit Card,1754.8,0.0689,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014361,C106709,New customers (first ~2 years),HDP,Broker,Credit Card,1946.87,0.0689,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009078,C110068,Active health-plan claimants,HDP,Broker,Credit Card,2090.09,0.0689,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003067,C108502,Established single-product,HDP,Bank Partner,Credit Card,3316.08,0.0688,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013972,C108888,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1886.39,0.0688,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000383,C104896,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1009.15,0.0687,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004270,C111692,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,2205.28,0.0687,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003434,C110267,Established single-product,DI,Direct,Cheque/EFT,1672.62,0.0687,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009543,C104480,Established single-product,DI,Direct,Cheque/EFT,2363.46,0.0687,Profile (channel / payment / product mix),Advisor courtesy call
+P1016088,C105924,Established single-product,DI,Direct,Cheque/EFT,1747.25,0.0687,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1005492,C111437,Established single-product,TERM20,Broker,Credit Card,194.32,0.0686,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008709,C110581,New customers (first ~2 years),DI,Direct,Cheque/EFT,1713.56,0.0686,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1009993,C106272,Active health-plan claimants,HDP,Broker,Credit Card,3324.43,0.0686,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003580,C107759,Active health-plan claimants,DI,Direct,Credit Card,1485.88,0.0685,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012701,C108295,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2071.59,0.0685,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015917,C110933,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,854.72,0.0685,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012734,C104625,New customers (first ~2 years),TERM10,Broker,Credit Card,2499.53,0.0685,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009352,C104552,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1898.15,0.0685,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000697,C109895,Active health-plan claimants,HDP,Broker,Credit Card,2147.49,0.0685,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014357,C103597,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2278.92,0.0685,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009420,C103831,"Multi-product, high value",DI,Direct,Credit Card,695.12,0.0685,Profile (channel / payment / product mix),Advisor courtesy call
+P1007908,C109202,Established single-product,CI,Career Advisor,Credit Card,348.46,0.0684,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005869,C110349,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2234.25,0.0684,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009154,C101960,Established single-product,CI,Direct,Pre-Authorized Debit,1654.09,0.0683,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015399,C111865,New customers (first ~2 years),HDP,Bank Partner,Cheque/EFT,1811.08,0.0683,Profile (channel / payment / product mix),Advisor courtesy call
+P1013275,C106722,New customers (first ~2 years),TERM10,Direct,Credit Card,181.95,0.0683,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007960,C109335,Active health-plan claimants,HDP,Broker,Cheque/EFT,2552.07,0.0682,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002927,C110250,Established single-product,DI,Direct,Credit Card,2242.31,0.0682,Profile (channel / payment / product mix),Advisor courtesy call
+P1003042,C102770,"Multi-product, high value",HDP,Broker,Cheque/EFT,1987.92,0.0682,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009822,C101021,Active health-plan claimants,TERM10,Career Advisor,Cheque/EFT,161.71,0.0682,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013122,C109206,Active health-plan claimants,HDP,Broker,Cheque/EFT,2054.39,0.0681,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1003235,C106493,"Multi-product, high value",CI,Bank Partner,Credit Card,1126.06,0.0681,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015913,C111123,Active health-plan claimants,HDP,Broker,Credit Card,1055.38,0.068,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1012823,C107054,Active health-plan claimants,HDP,Broker,Credit Card,2634.32,0.068,Profile (channel / payment / product mix),Advisor courtesy call
+P1005913,C109703,"Multi-product, high value",TERM10,Career Advisor,Credit Card,345.29,0.068,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002980,C107351,"Multi-product, high value",TERM20,Direct,Credit Card,553.05,0.068,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010223,C109839,Active health-plan claimants,HDP,Direct,Cheque/EFT,3417.98,0.068,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002998,C101645,Established single-product,TERM10,Direct,Pre-Authorized Debit,261.93,0.068,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007393,C102376,"Multi-product, high value",DI,Direct,Credit Card,2975.31,0.0679,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006968,C102257,"Multi-product, high value",TERM20,Direct,Pre-Authorized Debit,78.1,0.0679,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005376,C106548,"Multi-product, high value",HDP,Career Advisor,Credit Card,3273.94,0.0679,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008409,C109905,Established single-product,CI,Direct,Cheque/EFT,3769.97,0.0679,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007112,C103292,New customers (first ~2 years),TERM20,Direct,Credit Card,304.54,0.0678,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000129,C103171,Active health-plan claimants,HDP,Direct,Credit Card,5540.22,0.0678,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005892,C108773,New customers (first ~2 years),TERM10,Direct,Credit Card,779.69,0.0678,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1002364,C100375,"Multi-product, high value",DI,Broker,Credit Card,2380.48,0.0677,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013765,C101005,Established single-product,CI,Direct,Credit Card,3469.89,0.0677,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004299,C101177,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1236.74,0.0677,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1016087,C107196,New customers (first ~2 years),CI,Direct,Credit Card,3539.22,0.0677,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1001199,C101788,Active health-plan claimants,HDP,Career Advisor,Credit Card,1120.75,0.0677,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000136,C105648,Active health-plan claimants,TERM20,Direct,Cheque/EFT,100.91,0.0677,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006855,C101475,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,1353.4,0.0677,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007345,C102317,Established single-product,TERM10,Direct,Credit Card,45.73,0.0676,Profile (channel / payment / product mix),Advisor courtesy call
+P1014844,C102823,New customers (first ~2 years),CI,Broker,Pre-Authorized Debit,929.96,0.0676,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008205,C111816,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1367.06,0.0676,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015760,C102251,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2232.6,0.0676,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1008311,C109664,Active health-plan claimants,HDP,Broker,Credit Card,2638.21,0.0675,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006523,C103525,"Multi-product, high value",HDP,Bank Partner,Credit Card,2886.56,0.0675,Profile (channel / payment / product mix),Advisor courtesy call
+P1000660,C102560,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1349.64,0.0675,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1001054,C108991,Active health-plan claimants,HDP,Career Advisor,Credit Card,2733.98,0.0675,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012985,C111755,New customers (first ~2 years),TERM20,Broker,Cheque/EFT,679.79,0.0675,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008390,C108288,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1522.71,0.0674,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004928,C108277,"Multi-product, high value",TERM10,Direct,Credit Card,3091.92,0.0674,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014739,C103004,New customers (first ~2 years),WHOLE,Career Advisor,Credit Card,2777.25,0.0674,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013446,C108852,"Multi-product, high value",HDP,Broker,Credit Card,3007.09,0.0673,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1005510,C109360,Active health-plan claimants,HDP,Broker,Credit Card,2266.34,0.0673,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1003340,C104928,Established single-product,DI,Broker,Cheque/EFT,2018.86,0.0672,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1010811,C108917,"Multi-product, high value",HDP,Career Advisor,Cheque/EFT,1557.24,0.0671,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012208,C106921,Established single-product,HDP,Direct,Pre-Authorized Debit,1308.87,0.0671,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005880,C102833,Active health-plan claimants,HDP,Bank Partner,Credit Card,1603.54,0.067,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009266,C111981,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1449.14,0.067,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1016437,C111673,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,2218.13,0.067,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012614,C103846,New customers (first ~2 years),TERM20,Direct,Credit Card,103.5,0.067,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009547,C107305,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,4682.81,0.0668,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002208,C100580,Active health-plan claimants,HDP,Career Advisor,Credit Card,3124.77,0.0668,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002549,C109957,"Multi-product, high value",HDP,Direct,Credit Card,2232.05,0.0667,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1011829,C100819,Established single-product,DI,Broker,Cheque/EFT,1900.54,0.0667,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008800,C103191,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,2876.64,0.0667,Recent complaint,Close the loop on the complaint before renewal
+P1006895,C103407,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,3563.83,0.0667,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012560,C109789,"Multi-product, high value",DI,Broker,Credit Card,1428.36,0.0667,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006686,C110174,Active health-plan claimants,HDP,Career Advisor,Credit Card,2056.53,0.0667,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008798,C105662,New customers (first ~2 years),TERM20,Direct,Credit Card,135.66,0.0667,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011256,C108593,Established single-product,TERM20,Broker,Credit Card,104.67,0.0666,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015835,C106758,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,3377.19,0.0665,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015365,C101003,Active health-plan claimants,HDP,Direct,Credit Card,2200.02,0.0665,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1007435,C108958,Active health-plan claimants,HDP,Broker,Credit Card,2365.33,0.0664,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004163,C102785,New customers (first ~2 years),CI,Direct,Credit Card,213.18,0.0664,Profile (channel / payment / product mix),Advisor courtesy call
+P1001061,C105905,New customers (first ~2 years),HDP,Broker,Credit Card,2149.26,0.0664,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007928,C110176,"Multi-product, high value",DI,Direct,Pre-Authorized Debit,858.3,0.0664,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013784,C110086,"Multi-product, high value",HDP,Direct,Credit Card,1786.84,0.0663,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012804,C105963,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2203.75,0.0663,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1008910,C111302,Active health-plan claimants,HDP,Broker,Credit Card,2527.84,0.0663,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006407,C107513,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,1093.87,0.0663,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003830,C101025,Active health-plan claimants,HDP,Career Advisor,Credit Card,1787.68,0.0662,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007970,C102310,Established single-product,CI,Bank Partner,Cheque/EFT,566.48,0.0662,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011306,C102617,"Multi-product, high value",HDP,Career Advisor,Credit Card,1682.45,0.0662,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013295,C106227,"Multi-product, high value",CI,Direct,Cheque/EFT,1792.0,0.0662,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1005750,C110140,"Multi-product, high value",DI,Direct,Pre-Authorized Debit,1754.51,0.0661,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002582,C104081,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1339.14,0.0661,Profile (channel / payment / product mix),Advisor courtesy call
+P1005241,C108886,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1324.7,0.0661,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004849,C105517,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1694.95,0.0661,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1015238,C100218,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2944.2,0.0661,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1012041,C105070,New customers (first ~2 years),CI,Direct,Credit Card,2102.64,0.0661,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005821,C107116,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2968.64,0.066,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012928,C107995,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,5182.77,0.066,Recent complaint,Close the loop on the complaint before renewal
+P1009446,C106520,Active health-plan claimants,DI,Bank Partner,Credit Card,1824.0,0.066,Recent complaint,Close the loop on the complaint before renewal
+P1001879,C101069,Active health-plan claimants,HDP,Career Advisor,Credit Card,1428.15,0.0659,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005695,C111457,New customers (first ~2 years),CI,Broker,Credit Card,3125.68,0.0659,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006356,C108938,New customers (first ~2 years),CI,Broker,Pre-Authorized Debit,2356.28,0.0658,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009338,C111871,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1398.52,0.0658,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005135,C108462,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,2228.61,0.0658,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007714,C103343,"Multi-product, high value",HDP,Direct,Credit Card,2561.16,0.0658,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1011665,C103192,Active health-plan claimants,HDP,Direct,Credit Card,2122.41,0.0657,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002488,C110772,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2260.76,0.0657,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013379,C110280,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,3231.17,0.0657,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006032,C110639,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,3161.24,0.0657,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007011,C100769,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2199.65,0.0657,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1001938,C107912,New customers (first ~2 years),TERM10,Direct,Credit Card,456.43,0.0657,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003228,C102934,Active health-plan claimants,HDP,Unknown,Pre-Authorized Debit,2683.38,0.0657,Profile (channel / payment / product mix),Advisor courtesy call
+P1016157,C110513,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2031.62,0.0657,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005828,C101635,Established single-product,TERM10,Direct,Credit Card,120.32,0.0656,Profile (channel / payment / product mix),Advisor courtesy call
+P1016007,C105234,Established single-product,TERM20,Broker,Credit Card,1033.09,0.0656,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011488,C108649,Active health-plan claimants,HDP,Bank Partner,Credit Card,2316.06,0.0655,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000883,C111643,Active health-plan claimants,HDP,Direct,Credit Card,2501.29,0.0655,Recent complaint,Close the loop on the complaint before renewal
+P1000370,C109257,New customers (first ~2 years),HDP,Broker,Credit Card,1673.47,0.0654,Profile (channel / payment / product mix),Advisor courtesy call
+P1008267,C108747,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1019.11,0.0654,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001152,C106912,Active health-plan claimants,HDP,Broker,Credit Card,1650.24,0.0654,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1011745,C111537,"Multi-product, high value",HDP,Career Advisor,Pre-Authorized Debit,3766.48,0.0654,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007308,C100979,New customers (first ~2 years),TERM10,Direct,Credit Card,447.15,0.0654,Profile (channel / payment / product mix),Advisor courtesy call
+P1010391,C103332,Active health-plan claimants,DI,Direct,Credit Card,2832.18,0.0654,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1010139,C103875,New customers (first ~2 years),TERM20,Direct,Cheque/EFT,355.39,0.0654,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1002089,C107764,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,2177.78,0.0654,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008649,C103360,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,1377.98,0.0654,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005854,C111773,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,5844.31,0.0654,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014055,C105119,New customers (first ~2 years),DI,Direct,Credit Card,2713.95,0.0653,Profile (channel / payment / product mix),Advisor courtesy call
+P1008810,C101692,"Multi-product, high value",HDP,Bank Partner,Cheque/EFT,2247.9,0.0653,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011813,C101966,"Multi-product, high value",TERM20,Broker,Pre-Authorized Debit,341.8,0.0653,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001585,C110850,Established single-product,TERM20,Direct,Credit Card,159.61,0.0652,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1003553,C106942,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,4885.76,0.0652,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001664,C102482,"Multi-product, high value",DI,Broker,Credit Card,2045.58,0.0652,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001009,C110266,Active health-plan claimants,HDP,Broker,Credit Card,2253.29,0.0652,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007555,C101750,"Multi-product, high value",HDP,Broker,Cheque/EFT,1867.81,0.0652,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1014124,C111657,Established single-product,HDP,Broker,Credit Card,1300.25,0.0651,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015640,C107199,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,2453.26,0.0651,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1014072,C100228,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2528.33,0.0651,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010664,C107532,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1130.95,0.0651,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005904,C106192,Established single-product,DI,Direct,Credit Card,1396.02,0.065,Profile (channel / payment / product mix),Advisor courtesy call
+P1015227,C107295,"Multi-product, high value",HDP,Bank Partner,Credit Card,1849.44,0.065,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009448,C107961,New customers (first ~2 years),TERM20,Direct,Credit Card,353.34,0.065,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1016245,C101301,Established single-product,TERM20,Bank Partner,Credit Card,446.35,0.065,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004056,C111710,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2789.69,0.065,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000907,C108024,"Multi-product, high value",HDP,Career Advisor,Credit Card,1197.62,0.0649,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006604,C107919,New customers (first ~2 years),DI,Direct,Credit Card,930.24,0.0649,Profile (channel / payment / product mix),Advisor courtesy call
+P1013695,C111032,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1678.54,0.0649,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001611,C105823,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,1587.3,0.0648,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1014758,C108979,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,2010.55,0.0648,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015750,C102289,Active health-plan claimants,HDP,Career Advisor,Credit Card,3372.33,0.0648,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010095,C111092,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1371.33,0.0648,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000693,C105505,Established single-product,DI,Bank Partner,Credit Card,933.97,0.0647,Profile (channel / payment / product mix),Advisor courtesy call
+P1004818,C108769,"Multi-product, high value",CI,Direct,Credit Card,1068.14,0.0646,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1010582,C106276,New customers (first ~2 years),TERM20,Direct,Credit Card,145.22,0.0646,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009925,C102841,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1358.51,0.0646,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003077,C105996,Active health-plan claimants,UL,Bank Partner,Credit Card,3933.21,0.0646,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006101,C100585,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2508.9,0.0646,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004223,C105176,Active health-plan claimants,HDP,Direct,Credit Card,3513.79,0.0645,Profile (channel / payment / product mix),Advisor courtesy call
+P1005840,C110290,Established single-product,DI,Direct,Credit Card,2005.69,0.0645,Profile (channel / payment / product mix),Advisor courtesy call
+P1002663,C102748,New customers (first ~2 years),CI,Direct,Credit Card,716.25,0.0644,Profile (channel / payment / product mix),Advisor courtesy call
+P1001332,C103493,New customers (first ~2 years),DI,Career Advisor,Credit Card,1433.56,0.0644,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007905,C107858,New customers (first ~2 years),TERM20,Direct,Credit Card,136.95,0.0644,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005379,C110984,Established single-product,HDP,Direct,Pre-Authorized Debit,1165.39,0.0644,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1003601,C111276,"Multi-product, high value",TERM10,Direct,Credit Card,535.33,0.0644,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011424,C109098,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,5222.17,0.0644,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000520,C110258,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1118.07,0.0643,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001386,C105576,Established single-product,TERM20,Broker,Credit Card,390.82,0.0643,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002150,C104032,Active health-plan claimants,HDP,Direct,Credit Card,2247.04,0.0643,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1000813,C103931,New customers (first ~2 years),CI,Direct,Credit Card,875.86,0.0643,Profile (channel / payment / product mix),Advisor courtesy call
+P1003754,C100244,New customers (first ~2 years),HDP,Bank Partner,Cheque/EFT,1863.68,0.0642,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1000493,C101220,"Multi-product, high value",HDP,Direct,Credit Card,1572.56,0.0642,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009697,C106483,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2041.8,0.0642,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007447,C103386,"Multi-product, high value",DI,Broker,Cheque/EFT,2065.31,0.0642,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1007894,C110634,New customers (first ~2 years),TERM20,Direct,Credit Card,503.71,0.0642,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006469,C102177,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1218.82,0.0642,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013524,C105365,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1473.2,0.0642,Recent complaint,Close the loop on the complaint before renewal
+P1004097,C100390,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1379.16,0.0641,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014835,C104038,Active health-plan claimants,HDP,Broker,Credit Card,2475.62,0.0641,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005994,C110972,"Multi-product, high value",TERM10,Career Advisor,Credit Card,286.6,0.0641,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007992,C108218,"Multi-product, high value",DI,Career Advisor,Credit Card,2364.13,0.064,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002965,C108321,Established single-product,TERM20,Direct,Credit Card,179.12,0.064,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002720,C104449,"Multi-product, high value",HDP,Bank Partner,Credit Card,5206.13,0.064,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1003197,C100394,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,1245.48,0.064,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1010372,C108701,"Multi-product, high value",TERM20,Career Advisor,Credit Card,401.14,0.0639,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000247,C109143,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2230.76,0.0639,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003435,C101626,New customers (first ~2 years),DI,Broker,Cheque/EFT,1856.21,0.0639,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001119,C109972,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1982.52,0.0639,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1013323,C109346,Established single-product,TERM20,Direct,Pre-Authorized Debit,498.07,0.0638,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006225,C101400,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1108.59,0.0638,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003592,C105458,Active health-plan claimants,HDP,Direct,Credit Card,2692.09,0.0638,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007228,C110744,Active health-plan claimants,HDP,Bank Partner,Credit Card,2577.39,0.0638,Profile (channel / payment / product mix),Advisor courtesy call
+P1008013,C111151,Established single-product,TERM20,Broker,Credit Card,493.05,0.0638,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012467,C101464,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1620.87,0.0638,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1015126,C111340,Active health-plan claimants,DI,Bank Partner,Pre-Authorized Debit,2234.0,0.0637,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014012,C100911,Established single-product,CI,Direct,Pre-Authorized Debit,871.38,0.0637,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000121,C104292,"Multi-product, high value",TERM10,Direct,Credit Card,120.37,0.0637,Profile (channel / payment / product mix),Advisor courtesy call
+P1013638,C102979,Established single-product,TERM20,Bank Partner,Cheque/EFT,756.3,0.0637,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003952,C105651,Active health-plan claimants,HDP,Broker,Credit Card,1817.15,0.0636,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1016339,C101367,Established single-product,TERM20,Direct,Credit Card,179.95,0.0636,Profile (channel / payment / product mix),Advisor courtesy call
+P1012983,C109552,Established single-product,CI,Direct,Cheque/EFT,1110.27,0.0636,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007620,C111734,New customers (first ~2 years),CI,Direct,Credit Card,1040.01,0.0635,Profile (channel / payment / product mix),Advisor courtesy call
+P1003166,C110798,Established single-product,TERM10,Direct,Credit Card,150.57,0.0635,Profile (channel / payment / product mix),Advisor courtesy call
+P1015726,C102303,Established single-product,CI,Direct,Credit Card,1914.03,0.0635,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1010776,C101539,Established single-product,TERM20,Direct,Credit Card,165.16,0.0635,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1002289,C110229,New customers (first ~2 years),TERM10,Direct,Credit Card,629.82,0.0634,Profile (channel / payment / product mix),Advisor courtesy call
+P1003122,C105440,"Multi-product, high value",DI,Career Advisor,Credit Card,2157.05,0.0634,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005905,C108989,Established single-product,CI,Direct,Credit Card,196.46,0.0634,Profile (channel / payment / product mix),Advisor courtesy call
+P1009913,C100593,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1500.03,0.0634,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005155,C104018,New customers (first ~2 years),TERM20,Direct,Credit Card,296.24,0.0634,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1007638,C108200,Active health-plan claimants,HDP,Career Advisor,Credit Card,3383.35,0.0633,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002800,C111222,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2057.99,0.0633,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003776,C106984,Established single-product,HDP,Broker,Pre-Authorized Debit,1929.02,0.0633,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015944,C110459,New customers (first ~2 years),TERM20,Direct,Credit Card,419.18,0.0633,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011342,C109265,Active health-plan claimants,HDP,Broker,Credit Card,1316.94,0.0632,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008887,C110968,New customers (first ~2 years),CI,Direct,Pre-Authorized Debit,4633.84,0.0632,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006245,C100262,New customers (first ~2 years),CI,Direct,Credit Card,1736.94,0.0631,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1004861,C107721,New customers (first ~2 years),TERM20,Direct,Credit Card,204.17,0.0631,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013400,C108885,"Multi-product, high value",HDP,Bank Partner,Credit Card,1454.36,0.0631,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009876,C106188,Established single-product,CI,Direct,Credit Card,195.09,0.063,Profile (channel / payment / product mix),Advisor courtesy call
+P1013827,C101109,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1338.83,0.0629,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004539,C101042,New customers (first ~2 years),TERM20,Direct,Pre-Authorized Debit,463.34,0.0628,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008005,C108089,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,2602.07,0.0628,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1001644,C108688,Established single-product,TERM10,Direct,Credit Card,143.85,0.0628,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015894,C109846,New customers (first ~2 years),TERM20,Career Advisor,Credit Card,612.29,0.0628,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011580,C100442,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1204.64,0.0628,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009296,C110694,New customers (first ~2 years),TERM20,Direct,Credit Card,203.63,0.0627,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003491,C102108,"Multi-product, high value",TERM10,Bank Partner,Credit Card,236.94,0.0627,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011204,C110204,Established single-product,DI,Bank Partner,Credit Card,1372.32,0.0626,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006569,C102923,New customers (first ~2 years),HDP,Bank Partner,Cheque/EFT,1672.47,0.0626,Profile (channel / payment / product mix),Advisor courtesy call
+P1006963,C105972,New customers (first ~2 years),CI,Direct,Credit Card,4601.68,0.0626,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003368,C100788,Active health-plan claimants,HDP,Broker,Credit Card,2953.22,0.0626,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011906,C107264,Established single-product,UL,Direct,Credit Card,537.89,0.0626,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010413,C107676,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1835.7,0.0626,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1010464,C110211,New customers (first ~2 years),CI,Direct,Credit Card,629.19,0.0626,Profile (channel / payment / product mix),Advisor courtesy call
+P1015091,C111257,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1011.3,0.0625,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1000635,C104146,Active health-plan claimants,HDP,Broker,Credit Card,2272.18,0.0625,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008329,C110394,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,2526.85,0.0625,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1014171,C105485,"Multi-product, high value",HDP,Broker,Cheque/EFT,3290.92,0.0625,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010611,C111849,New customers (first ~2 years),HDP,Career Advisor,Pre-Authorized Debit,3880.16,0.0624,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009587,C103544,Established single-product,CI,Direct,Credit Card,576.77,0.0624,Profile (channel / payment / product mix),Advisor courtesy call
+P1013258,C109170,Established single-product,CI,Direct,Credit Card,435.57,0.0624,Profile (channel / payment / product mix),Advisor courtesy call
+P1012244,C101794,"Multi-product, high value",DI,Direct,Credit Card,2281.89,0.0623,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1016458,C104786,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,2697.03,0.0623,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005570,C106721,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2375.56,0.0623,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1010762,C100488,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2873.44,0.0623,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009607,C103860,Established single-product,HDP,Career Advisor,Credit Card,3483.46,0.0623,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003966,C109485,"Multi-product, high value",HDP,Broker,Credit Card,1625.69,0.0622,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1008254,C111050,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1812.56,0.0621,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002453,C109920,"Multi-product, high value",DI,Direct,Credit Card,1168.25,0.062,Profile (channel / payment / product mix),Advisor courtesy call
+P1001803,C102202,New customers (first ~2 years),TERM20,Direct,Cheque/EFT,231.93,0.062,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005930,C107436,Established single-product,TERM10,Bank Partner,Pre-Authorized Debit,48.24,0.062,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003366,C104866,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1684.5,0.062,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011748,C105884,Active health-plan claimants,HDP,Career Advisor,Credit Card,4111.57,0.062,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004028,C105895,Established single-product,CI,Direct,Credit Card,577.23,0.062,Profile (channel / payment / product mix),Advisor courtesy call
+P1008736,C111693,"Multi-product, high value",HDP,Bank Partner,Pre-Authorized Debit,1705.64,0.0619,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005812,C101797,Established single-product,DI,Direct,Cheque/EFT,1522.12,0.0619,Profile (channel / payment / product mix),Advisor courtesy call
+P1008419,C109537,"Multi-product, high value",TERM10,Direct,Credit Card,453.22,0.0618,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1014667,C105809,New customers (first ~2 years),DI,Broker,Credit Card,1713.37,0.0618,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011082,C104145,New customers (first ~2 years),TERM10,Direct,Credit Card,834.88,0.0618,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008533,C100030,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,3998.77,0.0618,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006493,C111250,Active health-plan claimants,HDP,Broker,Credit Card,2980.96,0.0618,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008665,C107644,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1751.33,0.0618,Profile (channel / payment / product mix),Advisor courtesy call
+P1006014,C109237,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,1941.84,0.0618,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009400,C111365,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,4651.24,0.0617,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008480,C109812,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1578.95,0.0617,Profile (channel / payment / product mix),Advisor courtesy call
+P1012119,C107710,New customers (first ~2 years),HDP,Career Advisor,Cheque/EFT,1708.38,0.0616,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1006935,C111596,New customers (first ~2 years),HDP,Broker,Cheque/EFT,3057.62,0.0616,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1015383,C106120,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1246.5,0.0616,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012626,C106470,"Multi-product, high value",HDP,Direct,Credit Card,3066.72,0.0616,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1001578,C109854,New customers (first ~2 years),DI,Broker,Credit Card,2259.27,0.0615,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014252,C105059,"Multi-product, high value",CI,Direct,Credit Card,2212.32,0.0615,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001530,C107453,Established single-product,CI,Direct,Credit Card,757.98,0.0615,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006405,C100946,"Multi-product, high value",DI,Direct,Pre-Authorized Debit,3420.48,0.0615,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003020,C100903,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1170.2,0.0614,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1011943,C108232,Active health-plan claimants,HDP,Broker,Credit Card,1496.22,0.0614,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1014808,C111680,New customers (first ~2 years),TERM10,Direct,Credit Card,151.69,0.0614,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004014,C100684,Established single-product,CI,Direct,Cheque/EFT,410.31,0.0614,Profile (channel / payment / product mix),Advisor courtesy call
+P1002989,C110737,"Multi-product, high value",CI,Bank Partner,Credit Card,2020.85,0.0614,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005217,C106103,"Multi-product, high value",TERM20,Broker,Credit Card,170.57,0.0613,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004311,C108386,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,3750.55,0.0613,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005009,C111558,Established single-product,CI,Broker,Credit Card,1655.9,0.0613,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009364,C103511,Established single-product,CI,Broker,Cheque/EFT,1504.64,0.0613,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000978,C111294,Established single-product,TERM10,Direct,Cheque/EFT,481.01,0.0612,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1002094,C103602,Established single-product,CI,Direct,Credit Card,1259.71,0.0612,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014128,C107110,"Multi-product, high value",DI,Bank Partner,Cheque/EFT,3239.87,0.0612,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008175,C109053,Active health-plan claimants,HDP,Career Advisor,Credit Card,2678.64,0.0612,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1003879,C103791,"Multi-product, high value",HDP,Career Advisor,Pre-Authorized Debit,1557.45,0.0612,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005038,C111501,Established single-product,TERM10,Direct,Credit Card,216.47,0.0611,Profile (channel / payment / product mix),Advisor courtesy call
+P1002514,C103802,New customers (first ~2 years),CI,Direct,Cheque/EFT,824.27,0.0611,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1000508,C102617,"Multi-product, high value",TERM20,Broker,Credit Card,145.73,0.0611,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1005808,C104510,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1425.86,0.0611,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006869,C109269,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1975.63,0.061,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002861,C103261,"Multi-product, high value",DI,Direct,Credit Card,817.57,0.061,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1005368,C103056,Established single-product,TERM10,Direct,Credit Card,204.55,0.061,Profile (channel / payment / product mix),Advisor courtesy call
+P1011647,C110143,Active health-plan claimants,TERM10,Broker,Pre-Authorized Debit,3118.17,0.061,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002904,C110058,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1621.82,0.061,Profile (channel / payment / product mix),Advisor courtesy call
+P1009800,C105901,Active health-plan claimants,HDP,Direct,Credit Card,2929.18,0.0609,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004792,C106512,Established single-product,TERM20,Direct,Credit Card,258.64,0.0609,Profile (channel / payment / product mix),Advisor courtesy call
+P1000415,C103588,New customers (first ~2 years),DI,Broker,Credit Card,731.85,0.0609,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005792,C111891,Active health-plan claimants,TERM20,Direct,Cheque/EFT,1544.48,0.0609,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1014971,C109544,Established single-product,TERM20,Direct,Credit Card,417.72,0.0608,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015086,C101466,New customers (first ~2 years),TERM10,Direct,Credit Card,336.42,0.0608,Profile (channel / payment / product mix),Advisor courtesy call
+P1009519,C101546,Active health-plan claimants,HDP,Direct,Credit Card,2590.28,0.0608,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004995,C111281,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1911.48,0.0608,Profile (channel / payment / product mix),Advisor courtesy call
+P1007432,C104414,"Multi-product, high value",DI,Direct,Cheque/EFT,1729.36,0.0608,Profile (channel / payment / product mix),Advisor courtesy call
+P1014825,C105900,Active health-plan claimants,HDP,Broker,Credit Card,3513.56,0.0608,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1013684,C111727,"Multi-product, high value",CI,Direct,Credit Card,1190.1,0.0607,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007814,C104548,Active health-plan claimants,HDP,Broker,Credit Card,1910.88,0.0607,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012726,C108745,"Multi-product, high value",HDP,Direct,Credit Card,1542.41,0.0607,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1016164,C102427,Active health-plan claimants,HDP,Unknown,Pre-Authorized Debit,1599.87,0.0607,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1007914,C108652,"Multi-product, high value",HDP,Direct,Credit Card,3104.18,0.0607,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002714,C106812,Active health-plan claimants,HDP,Career Advisor,Credit Card,3198.8,0.0607,Recent complaint,Close the loop on the complaint before renewal
+P1011359,C104954,New customers (first ~2 years),TERM20,Direct,Credit Card,444.75,0.0606,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012568,C105212,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2370.48,0.0605,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009863,C109308,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,2529.14,0.0605,Profile (channel / payment / product mix),Advisor courtesy call
+P1003514,C109843,"Multi-product, high value",HDP,Bank Partner,Pre-Authorized Debit,3427.94,0.0605,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000901,C102068,New customers (first ~2 years),DI,Broker,Cheque/EFT,879.03,0.0605,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1003344,C111286,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,3017.67,0.0605,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1007361,C108059,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,2008.39,0.0605,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006792,C107635,New customers (first ~2 years),HDP,Career Advisor,Credit Card,2811.15,0.0605,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1014180,C108282,Established single-product,TERM20,Direct,Credit Card,155.99,0.0605,Profile (channel / payment / product mix),Advisor courtesy call
+P1008176,C106568,Established single-product,TERM20,Bank Partner,Pre-Authorized Debit,419.9,0.0605,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012245,C110236,Active health-plan claimants,HDP,Bank Partner,Credit Card,2884.74,0.0605,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1006737,C104785,Active health-plan claimants,HDP,Bank Partner,Credit Card,3288.34,0.0605,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1008787,C104764,Established single-product,HDP,Career Advisor,Cheque/EFT,1254.58,0.0604,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1003298,C107109,Established single-product,TERM20,Career Advisor,Cheque/EFT,108.55,0.0604,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010310,C102596,Established single-product,CI,Broker,Credit Card,1852.1,0.0604,Recent complaint,Close the loop on the complaint before renewal
+P1006165,C104398,Active health-plan claimants,HDP,Career Advisor,Credit Card,3312.86,0.0603,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1007806,C110728,Established single-product,TERM20,Direct,Credit Card,1021.71,0.0603,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1001129,C107234,"Multi-product, high value",CI,Broker,Credit Card,1352.39,0.0603,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001044,C108737,"Multi-product, high value",HDP,Career Advisor,Cheque/EFT,1950.06,0.0603,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1007170,C109377,"Multi-product, high value",HDP,Direct,Credit Card,1320.12,0.0603,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005594,C101207,Established single-product,UL,Direct,Credit Card,1068.84,0.0603,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009201,C100847,Active health-plan claimants,HDP,Broker,Credit Card,2589.62,0.0603,Profile (channel / payment / product mix),Advisor courtesy call
+P1004381,C105121,Established single-product,TERM10,Direct,Cheque/EFT,199.78,0.0603,Profile (channel / payment / product mix),Advisor courtesy call
+P1005020,C104106,Active health-plan claimants,HDP,Direct,Credit Card,2141.97,0.0602,Profile (channel / payment / product mix),Advisor courtesy call
+P1015948,C103525,"Multi-product, high value",TERM10,Direct,Credit Card,1424.3,0.0601,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1002484,C109078,Active health-plan claimants,HDP,Direct,Cheque/EFT,2169.38,0.0601,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1015304,C106022,New customers (first ~2 years),CI,Career Advisor,Credit Card,2713.42,0.0601,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002205,C101553,"Multi-product, high value",DI,Direct,Pre-Authorized Debit,1207.12,0.0601,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007779,C105789,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,1224.83,0.0601,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006114,C102164,Active health-plan claimants,HDP,Direct,Credit Card,3617.88,0.0601,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004098,C100494,Established single-product,TERM20,Career Advisor,Credit Card,273.77,0.0601,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002075,C103210,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,3983.52,0.06,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012516,C109275,Active health-plan claimants,HDP,Bank Partner,Credit Card,4512.16,0.06,Recent complaint,Close the loop on the complaint before renewal
+P1003622,C111162,Active health-plan claimants,TERM20,Direct,Credit Card,300.06,0.06,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009308,C109339,"Multi-product, high value",CI,Direct,Credit Card,837.93,0.06,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1002683,C108747,Active health-plan claimants,TERM20,Direct,Cheque/EFT,179.71,0.06,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008444,C105766,"Multi-product, high value",DI,Direct,Credit Card,2132.15,0.06,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1001202,C104133,Established single-product,TERM20,Direct,Credit Card,87.89,0.06,Profile (channel / payment / product mix),Advisor courtesy call
+P1003748,C105032,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1155.64,0.06,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004031,C111169,New customers (first ~2 years),HDP,Direct,Pre-Authorized Debit,1922.96,0.06,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002216,C105997,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,4074.34,0.06,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012606,C103064,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1546.18,0.0599,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009297,C100046,New customers (first ~2 years),DI,Broker,Credit Card,1494.6,0.0599,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012361,C107026,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2549.79,0.0599,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002947,C107952,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,1593.18,0.0599,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1008458,C102239,Active health-plan claimants,HDP,Broker,Credit Card,3093.83,0.0598,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1011438,C103293,Active health-plan claimants,HDP,Bank Partner,Credit Card,6729.73,0.0598,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004348,C110133,Established single-product,TERM20,Direct,Cheque/EFT,156.94,0.0597,Profile (channel / payment / product mix),Advisor courtesy call
+P1012272,C102274,"Multi-product, high value",HDP,Direct,Credit Card,2247.14,0.0597,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1006116,C109751,Active health-plan claimants,HDP,Bank Partner,Credit Card,2764.83,0.0597,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009663,C102106,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1720.27,0.0597,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002944,C102847,New customers (first ~2 years),HDP,Broker,Cheque/EFT,2087.9,0.0597,Profile (channel / payment / product mix),Advisor courtesy call
+P1000614,C104378,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1977.98,0.0597,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015756,C104401,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,3035.06,0.0597,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1013873,C108561,Established single-product,TERM10,Bank Partner,Credit Card,776.1,0.0596,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007262,C107792,New customers (first ~2 years),DI,Direct,Credit Card,1301.32,0.0596,Profile (channel / payment / product mix),Advisor courtesy call
+P1000683,C108527,New customers (first ~2 years),HDP,Broker,Credit Card,2486.27,0.0596,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004645,C106159,Established single-product,DI,Direct,Credit Card,1922.89,0.0596,Profile (channel / payment / product mix),Advisor courtesy call
+P1011245,C109967,New customers (first ~2 years),CI,Bank Partner,Credit Card,1518.34,0.0596,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1012057,C104224,Active health-plan claimants,HDP,Bank Partner,Cheque/EFT,2481.91,0.0595,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1011050,C109347,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1146.17,0.0595,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001907,C108023,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,2903.54,0.0595,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002282,C105584,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1987.69,0.0595,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010930,C110119,Established single-product,DI,Direct,Pre-Authorized Debit,1824.07,0.0595,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014247,C109034,"Multi-product, high value",TERM20,Bank Partner,Cheque/EFT,472.5,0.0595,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009070,C107279,Active health-plan claimants,HDP,Broker,Credit Card,2807.44,0.0595,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1001411,C106563,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1284.58,0.0595,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001984,C108913,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,3174.94,0.0595,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1003349,C100102,New customers (first ~2 years),TERM10,Bank Partner,Pre-Authorized Debit,211.27,0.0594,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1001364,C107618,Active health-plan claimants,HDP,Broker,Cheque/EFT,1635.78,0.0594,Profile (channel / payment / product mix),Advisor courtesy call
+P1001901,C110094,New customers (first ~2 years),TERM20,Direct,Pre-Authorized Debit,274.37,0.0594,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1012015,C110105,New customers (first ~2 years),CI,Direct,Credit Card,2077.07,0.0594,Profile (channel / payment / product mix),Advisor courtesy call
+P1012933,C110036,New customers (first ~2 years),UL,Bank Partner,Cheque/EFT,2552.18,0.0594,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011380,C109155,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,3590.16,0.0594,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011742,C106248,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,2641.66,0.0594,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1000524,C109054,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,1702.07,0.0594,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012750,C110503,"Multi-product, high value",DI,Direct,Credit Card,1375.03,0.0594,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011409,C107598,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,1463.65,0.0594,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004525,C103237,"Multi-product, high value",TERM10,Direct,Credit Card,311.08,0.0593,Recent complaint,Close the loop on the complaint before renewal
+P1002544,C107877,New customers (first ~2 years),TERM20,Broker,Pre-Authorized Debit,126.37,0.0593,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004041,C109095,"Multi-product, high value",TERM10,Direct,Credit Card,337.55,0.0593,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1003774,C110954,Active health-plan claimants,HDP,Broker,Pre-Authorized Debit,1128.32,0.0593,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011087,C102224,Established single-product,TERM20,Direct,Credit Card,351.88,0.0592,Profile (channel / payment / product mix),Advisor courtesy call
+P1013708,C109058,New customers (first ~2 years),CI,Direct,Credit Card,1004.38,0.0592,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006669,C107868,"Multi-product, high value",TERM10,Direct,Credit Card,416.66,0.0592,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1001524,C100215,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1054.77,0.0592,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008940,C102518,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,2272.77,0.0592,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1005036,C109169,"Multi-product, high value",HDP,Direct,Cheque/EFT,2945.25,0.0592,Price increase over 8% at renewal,Review coverage options or alternative plan to soften the increase
+P1012581,C109892,"Multi-product, high value",HDP,Career Advisor,Pre-Authorized Debit,942.56,0.0591,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1012045,C107466,Established single-product,DI,Broker,Credit Card,1708.88,0.0591,Recent complaint,Close the loop on the complaint before renewal
+P1014981,C101533,Established single-product,DI,Direct,Pre-Authorized Debit,2175.19,0.0591,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1007677,C104314,"Multi-product, high value",DI,Broker,Credit Card,2554.3,0.0591,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1004739,C105817,Active health-plan claimants,HDP,Career Advisor,Credit Card,3468.67,0.059,Recent complaint,Close the loop on the complaint before renewal
+P1013782,C100641,"Multi-product, high value",TERM20,Direct,Pre-Authorized Debit,988.38,0.059,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1015392,C102555,Active health-plan claimants,TERM10,Bank Partner,Credit Card,150.64,0.059,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1004411,C105174,Established single-product,TERM10,Career Advisor,Credit Card,136.38,0.0589,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002508,C101181,Established single-product,TERM10,Direct,Credit Card,141.06,0.0588,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1007023,C111045,"Multi-product, high value",HDP,Bank Partner,Credit Card,4848.8,0.0588,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1008085,C101849,Established single-product,CI,Broker,Credit Card,780.77,0.0588,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000233,C104442,Established single-product,TERM10,Direct,Credit Card,233.7,0.0588,Profile (channel / payment / product mix),Advisor courtesy call
+P1009942,C101674,"Multi-product, high value",HDP,Direct,Credit Card,1652.51,0.0588,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1009482,C107005,New customers (first ~2 years),CI,Broker,Cheque/EFT,614.61,0.0588,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006786,C110417,"Multi-product, high value",TERM10,Direct,Credit Card,832.73,0.0587,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1013023,C111617,New customers (first ~2 years),HDP,Career Advisor,Credit Card,1740.91,0.0586,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1015037,C100524,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,1531.53,0.0586,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1009257,C107379,Active health-plan claimants,HDP,Career Advisor,Credit Card,2199.13,0.0586,Profile (channel / payment / product mix),Advisor courtesy call
+P1012518,C105918,Established single-product,HDP,Career Advisor,Pre-Authorized Debit,1453.33,0.0586,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004255,C103237,"Multi-product, high value",HDP,Career Advisor,Cheque/EFT,2207.73,0.0586,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1011933,C103431,"Multi-product, high value",UL,Direct,Credit Card,1910.61,0.0586,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1000743,C102710,Active health-plan claimants,HDP,Broker,Credit Card,2850.04,0.0585,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1012638,C104088,"Multi-product, high value",CI,Direct,Credit Card,1430.1,0.0585,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1005661,C100964,Active health-plan claimants,HDP,Bank Partner,Credit Card,3687.8,0.0585,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009540,C111141,Active health-plan claimants,HDP,Broker,Credit Card,2281.7,0.0585,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1014978,C110888,Established single-product,TERM20,Broker,Credit Card,528.01,0.0585,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014594,C109963,New customers (first ~2 years),TERM20,Direct,Credit Card,1123.56,0.0584,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1000201,C103043,Established single-product,TERM20,Direct,Credit Card,182.86,0.0584,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1007006,C111807,"Multi-product, high value",TERM20,Direct,Credit Card,74.05,0.0584,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1014865,C109709,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1720.77,0.0584,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012559,C107757,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2710.04,0.0584,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1004417,C108972,Established single-product,DI,Broker,Pre-Authorized Debit,2066.33,0.0584,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011734,C102151,"Multi-product, high value",HDP,Bank Partner,Pre-Authorized Debit,1868.7,0.0584,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1013273,C110667,Established single-product,DI,Broker,Credit Card,3057.1,0.0583,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006403,C111538,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2695.4,0.0583,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009706,C102088,Active health-plan claimants,HDP,Direct,Pre-Authorized Debit,2189.25,0.0583,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010175,C102158,New customers (first ~2 years),HDP,Broker,Cheque/EFT,2242.1,0.0583,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1004778,C102524,New customers (first ~2 years),TERM20,Direct,Credit Card,561.24,0.0583,Profile (channel / payment / product mix),Advisor courtesy call
+P1001486,C105677,New customers (first ~2 years),TERM20,Direct,Credit Card,1438.82,0.0583,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1006609,C102877,"Multi-product, high value",TERM10,Career Advisor,Credit Card,248.53,0.0583,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1013168,C105818,Established single-product,CI,Direct,Credit Card,299.46,0.0583,Profile (channel / payment / product mix),Advisor courtesy call
+P1000376,C109302,New customers (first ~2 years),CI,Direct,Pre-Authorized Debit,545.41,0.0582,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013710,C103765,New customers (first ~2 years),CI,Direct,Credit Card,5026.68,0.0582,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1006997,C105439,Active health-plan claimants,HDP,Broker,Credit Card,2139.21,0.0581,Profile (channel / payment / product mix),Advisor courtesy call
+P1003983,C107234,"Multi-product, high value",HDP,Bank Partner,Pre-Authorized Debit,2074.78,0.0581,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008342,C110686,Established single-product,TERM10,Direct,Pre-Authorized Debit,301.38,0.0581,Recent complaint,Close the loop on the complaint before renewal
+P1003188,C100989,"Multi-product, high value",HDP,Career Advisor,Pre-Authorized Debit,1724.66,0.0581,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1016254,C111788,"Multi-product, high value",HDP,Direct,Pre-Authorized Debit,1591.22,0.058,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1000331,C107154,New customers (first ~2 years),CI,Direct,Cheque/EFT,1095.16,0.058,Profile (channel / payment / product mix),Advisor courtesy call
+P1002777,C102132,"Multi-product, high value",UL,Direct,Credit Card,2437.44,0.058,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1002102,C102018,"Multi-product, high value",TERM10,Direct,Cheque/EFT,165.4,0.058,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008500,C104482,Established single-product,TERM20,Direct,Credit Card,1947.13,0.058,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1011147,C108664,"Multi-product, high value",HDP,Broker,Pre-Authorized Debit,2197.33,0.058,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1006063,C110099,New customers (first ~2 years),CI,Direct,Credit Card,1050.95,0.058,Profile (channel / payment / product mix),Advisor courtesy call
+P1014976,C110091,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2681.28,0.0579,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011534,C105228,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,1429.34,0.0579,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1002593,C105145,New customers (first ~2 years),CI,Direct,Credit Card,2292.94,0.0579,Profile (channel / payment / product mix),Advisor courtesy call
+P1006613,C102651,Established single-product,CI,Direct,Pre-Authorized Debit,1325.99,0.0579,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1009692,C101523,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2006.76,0.0579,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1013643,C110990,Established single-product,TERM20,Direct,Credit Card,131.63,0.0578,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1013398,C108981,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2197.94,0.0578,Recent complaint,Close the loop on the complaint before renewal
+P1011227,C102986,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,1746.56,0.0578,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001058,C111265,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2736.64,0.0578,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007539,C101262,Active health-plan claimants,HDP,Direct,Credit Card,3587.41,0.0578,Profile (channel / payment / product mix),Advisor courtesy call
+P1006015,C101167,"Multi-product, high value",HDP,Bank Partner,Pre-Authorized Debit,2041.81,0.0577,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1011695,C110138,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,3736.72,0.0577,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1004970,C107640,"Multi-product, high value",HDP,Bank Partner,Pre-Authorized Debit,1026.16,0.0577,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1012169,C102511,Active health-plan claimants,HDP,Career Advisor,Cheque/EFT,2520.69,0.0577,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1012772,C105596,Established single-product,HDP,Direct,Pre-Authorized Debit,1837.05,0.0576,Profile (channel / payment / product mix),Advisor courtesy call
+P1002077,C107821,Established single-product,CI,Broker,Pre-Authorized Debit,1057.73,0.0576,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007683,C107702,New customers (first ~2 years),HDP,Bank Partner,Pre-Authorized Debit,1930.68,0.0575,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001823,C105996,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2029.62,0.0575,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1002790,C107737,Established single-product,TERM10,Direct,Credit Card,731.53,0.0575,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001825,C110832,New customers (first ~2 years),HDP,Broker,Pre-Authorized Debit,2511.89,0.0575,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1008841,C108168,Established single-product,TERM10,Career Advisor,Credit Card,220.44,0.0575,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1007429,C111317,"Multi-product, high value",HDP,Direct,Credit Card,3166.85,0.0575,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1015632,C101975,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2553.68,0.0575,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1008180,C100506,Active health-plan claimants,HDP,Bank Partner,Pre-Authorized Debit,2149.26,0.0575,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1010327,C100169,Established single-product,TERM20,Direct,Credit Card,339.33,0.0575,Profile (channel / payment / product mix),Advisor courtesy call
+P1008521,C109712,Established single-product,CI,Career Advisor,Credit Card,216.21,0.0574,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1010396,C100455,"Multi-product, high value",HDP,Direct,Cheque/EFT,3121.64,0.0574,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1015787,C107073,"Multi-product, high value",CI,Bank Partner,Credit Card,896.5,0.0574,First-year customer,Onboarding check-in; confirm the policy fits their needs
+P1001209,C101170,Active health-plan claimants,HDP,Broker,Credit Card,2473.49,0.0574,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1012360,C104128,New customers (first ~2 years),DI,Broker,Cheque/EFT,924.01,0.0574,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1015104,C101639,Active health-plan claimants,HDP,Career Advisor,Pre-Authorized Debit,2680.21,0.0574,Recent denied claim,Explain the decision; review for appeal; senior agent call
+P1009253,C107460,"Multi-product, high value",TERM10,Broker,Pre-Authorized Debit,491.43,0.0573,Payment currently overdue,"Billing call: arrange payment, offer pre-authorized debit"
+P1006926,C103340,Active health-plan claimants,HDP,Bank Partner,Credit Card,1234.29,0.0573,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1005026,C100839,"Multi-product, high value",HDP,Direct,Credit Card,3116.95,0.0573,Claim took longer than target,Apologise; confirm claim is settled; fast-track next claim
+P1001283,C105875,New customers (first ~2 years),DI,Direct,Pre-Authorized Debit,1275.46,0.0573,Late payments in last 6 months,Offer pre-authorized debit or a different due date
+P1008182,C100448,"Multi-product, high value",HDP,Broker,Cheque/EFT,1890.21,0.0573,Recent denied claim,Explain the decision; review for appeal; senior agent call

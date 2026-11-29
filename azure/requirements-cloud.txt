@@ -1,0 +1,3 @@
+# Only for uploading the source extracts to your own ADLS Gen2 account
+azure-identity>=1.17
+azure-storage-file-datalake>=12.16

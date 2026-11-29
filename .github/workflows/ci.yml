@@ -1,0 +1,31 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - uses: actions/setup-java@v4          # PySpark needs a JVM
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt -r azure/requirements-dev.txt
+
+      - name: Build local warehouse and run reconciliation
+        run: python run_all.py --no-notebooks
+
+      - name: Test PySpark, Snowflake SQL and ADF definitions
+        run: python -m pytest azure/tests -q

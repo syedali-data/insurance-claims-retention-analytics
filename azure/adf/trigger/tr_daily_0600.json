@@ -1,0 +1,30 @@
+{
+    "name": "tr_daily_0600",
+    "properties": {
+        "description": "Daily refresh at 06:00 Toronto time. Created stopped: start it in ADF Studio (Manage > Triggers) when you want it.",
+        "annotations": [],
+        "runtimeState": "Stopped",
+        "pipelines": [
+            {
+                "pipelineReference": {
+                    "referenceName": "pl_insurance_daily_refresh",
+                    "type": "PipelineReference"
+                },
+                "parameters": {}
+            }
+        ],
+        "type": "ScheduleTrigger",
+        "typeProperties": {
+            "recurrence": {
+                "frequency": "Day",
+                "interval": 1,
+                "startTime": "2026-12-01T06:00:00",
+                "timeZone": "Eastern Standard Time",
+                "schedule": {
+                    "minutes": [0],
+                    "hours": [6]
+                }
+            }
+        }
+    }
+}

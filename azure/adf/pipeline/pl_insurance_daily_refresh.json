@@ -1,0 +1,229 @@
+{
+    "name": "pl_insurance_daily_refresh",
+    "properties": {
+        "description": "Bronze ingest (Databricks) -> silver + quality gate (Databricks) -> load staging, build core, reconcile (Snowflake). Any failure stops the run before reports are refreshed.",
+        "activities": [
+            {
+                "name": "nb_01_bronze_ingest",
+                "description": "Auto Loader: land new files from lake/landing as bronze Delta tables",
+                "type": "DatabricksNotebook",
+                "dependsOn": [],
+                "policy": {
+                    "timeout": "0.01:00:00",
+                    "retry": 1,
+                    "retryIntervalInSeconds": 120,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "userProperties": [],
+                "linkedServiceName": {
+                    "referenceName": "ls_databricks",
+                    "type": "LinkedServiceReference"
+                },
+                "typeProperties": {
+                    "notebookPath": {
+                        "value": "@{pipeline().parameters.repoPath}/azure/databricks/notebooks/01_bronze_ingest",
+                        "type": "Expression"
+                    },
+                    "baseParameters": {
+                        "catalog": {
+                            "value": "@pipeline().parameters.catalog",
+                            "type": "Expression"
+                        },
+                        "storage_account": {
+                            "value": "@pipeline().parameters.storageAccount",
+                            "type": "Expression"
+                        },
+                        "container": {
+                            "value": "@pipeline().parameters.container",
+                            "type": "Expression"
+                        },
+                        "run_id": {
+                            "value": "@pipeline().RunId",
+                            "type": "Expression"
+                        }
+                    }
+                }
+            },
+            {
+                "name": "nb_02_silver_transform",
+                "description": "Clean, de-duplicate, score data quality (fails below the gate), export Parquet for Snowflake",
+                "type": "DatabricksNotebook",
+                "dependsOn": [
+                    {
+                        "activity": "nb_01_bronze_ingest",
+                        "dependencyConditions": ["Succeeded"]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.01:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "userProperties": [],
+                "linkedServiceName": {
+                    "referenceName": "ls_databricks",
+                    "type": "LinkedServiceReference"
+                },
+                "typeProperties": {
+                    "notebookPath": {
+                        "value": "@{pipeline().parameters.repoPath}/azure/databricks/notebooks/02_silver_transform",
+                        "type": "Expression"
+                    },
+                    "baseParameters": {
+                        "catalog": {
+                            "value": "@pipeline().parameters.catalog",
+                            "type": "Expression"
+                        },
+                        "storage_account": {
+                            "value": "@pipeline().parameters.storageAccount",
+                            "type": "Expression"
+                        },
+                        "container": {
+                            "value": "@pipeline().parameters.container",
+                            "type": "Expression"
+                        },
+                        "run_id": {
+                            "value": "@pipeline().RunId",
+                            "type": "Expression"
+                        },
+                        "min_pass_rate": {
+                            "value": "@pipeline().parameters.minPassRate",
+                            "type": "Expression"
+                        }
+                    }
+                }
+            },
+            {
+                "name": "sf_load_staging",
+                "description": "Truncate + COPY INTO every Snowflake staging table from the Databricks export",
+                "type": "Script",
+                "dependsOn": [
+                    {
+                        "activity": "nb_02_silver_transform",
+                        "dependencyConditions": ["Succeeded"]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.00:30:00",
+                    "retry": 1,
+                    "retryIntervalInSeconds": 60,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "userProperties": [],
+                "linkedServiceName": {
+                    "referenceName": "ls_snowflake",
+                    "type": "LinkedServiceReference"
+                },
+                "typeProperties": {
+                    "scripts": [
+                        {
+                            "type": "Query",
+                            "text": {
+                                "value": "CALL AUDIT.SP_LOAD_STAGING('@{pipeline().RunId}')",
+                                "type": "Expression"
+                            }
+                        }
+                    ],
+                    "scriptBlockExecutionTimeout": "00:30:00"
+                }
+            },
+            {
+                "name": "sf_build_core",
+                "description": "Rebuild the CORE star schema",
+                "type": "Script",
+                "dependsOn": [
+                    {
+                        "activity": "sf_load_staging",
+                        "dependencyConditions": ["Succeeded"]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.00:30:00",
+                    "retry": 1,
+                    "retryIntervalInSeconds": 60,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "userProperties": [],
+                "linkedServiceName": {
+                    "referenceName": "ls_snowflake",
+                    "type": "LinkedServiceReference"
+                },
+                "typeProperties": {
+                    "scripts": [
+                        {
+                            "type": "Query",
+                            "text": "CALL CORE.SP_BUILD_CORE()"
+                        }
+                    ],
+                    "scriptBlockExecutionTimeout": "00:30:00"
+                }
+            },
+            {
+                "name": "sf_reconcile",
+                "description": "Source-to-report reconciliation; the procedure raises an error if any check fails",
+                "type": "Script",
+                "dependsOn": [
+                    {
+                        "activity": "sf_build_core",
+                        "dependencyConditions": ["Succeeded"]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.00:15:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "userProperties": [],
+                "linkedServiceName": {
+                    "referenceName": "ls_snowflake",
+                    "type": "LinkedServiceReference"
+                },
+                "typeProperties": {
+                    "scripts": [
+                        {
+                            "type": "Query",
+                            "text": {
+                                "value": "CALL AUDIT.SP_RUN_RECONCILIATION('@{pipeline().RunId}')",
+                                "type": "Expression"
+                            }
+                        }
+                    ],
+                    "scriptBlockExecutionTimeout": "00:15:00"
+                }
+            }
+        ],
+        "parameters": {
+            "repoPath": {
+                "type": "string",
+                "defaultValue": "/Users/<your_databricks_login_email>/insurance-claims-retention-analytics"
+            },
+            "storageAccount": {
+                "type": "string",
+                "defaultValue": "<storage_account>"
+            },
+            "container": {
+                "type": "string",
+                "defaultValue": "lake"
+            },
+            "catalog": {
+                "type": "string",
+                "defaultValue": ""
+            },
+            "minPassRate": {
+                "type": "string",
+                "defaultValue": "0.95"
+            }
+        },
+        "folder": {
+            "name": "insurance"
+        },
+        "annotations": ["portfolio", "insurance-analytics"]
+    }
+}

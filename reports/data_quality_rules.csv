@@ -1,0 +1,31 @@
+source,rule,failing_before,failing_after
+customers,unique person (no duplicate customer records),360,0
+customers,province is a valid 2-letter code,2489,0
+customers,"phone present, in standard +1XXXXXXXXXX format",7595,224
+customers,email present and lower-case,1286,481
+customers,date of birth in ISO format,1337,0
+customers,names trimmed and properly cased,1205,0
+customers,gender coded F/M/X,481,0
+policies,policy_id unique (no double-loaded rows),66,0
+policies,issue date in ISO format,1012,0
+policies,annual premium is numeric,1374,0
+policies,status in controlled list,1642,0
+policies,payment frequency in controlled list,2050,0
+policies,agent exists in agent master,65,65
+policies,customer is a master (not a duplicate) record,263,0
+renewals,premiums positive,0,0
+products,product name trimmed,1,0
+agents,agent_id unique,2,0
+agents,channel in controlled list,16,0
+invoices,due date in ISO format,28142,0
+invoices,amount due is positive,0,0
+payments,payment references a real invoice,338,338
+payments,not a duplicate charge,796,0
+claims,claim_id unique (no interface re-sends),250,0
+claims,status in controlled list,7403,0
+claims,adjuster team in standard format,3021,0
+claims,decision date not before reported date,192,0
+claims,claimed amount present,144,143
+interactions,interaction_id unique,67,0
+interactions,channel in controlled list,2257,0
+interactions,CSAT blank or within 1-5,90,0

@@ -1,0 +1,20 @@
+{
+    "name": "ls_databricks",
+    "properties": {
+        "description": "Runs the bronze and silver notebooks on the existing single-node cluster. Token comes from Key Vault.",
+        "annotations": [],
+        "type": "AzureDatabricks",
+        "typeProperties": {
+            "domain": "https://<databricks_workspace_url>",
+            "accessToken": {
+                "type": "AzureKeyVaultSecret",
+                "store": {
+                    "referenceName": "ls_keyvault",
+                    "type": "LinkedServiceReference"
+                },
+                "secretName": "databricks-pat"
+            },
+            "existingClusterId": "<databricks_cluster_id>"
+        }
+    }
+}
