@@ -2,6 +2,8 @@ name: ci
 
 on:
   push:
+    branches-ignore:
+      - adf_publish     # ADF writes ARM templates here on Publish; no code to test
   pull_request:
 
 jobs:
