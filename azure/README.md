@@ -118,8 +118,9 @@ Names used below - pick your own and keep a note of them:
    paste the access connector resource ID. Name it `cred_lake`.
 4. *External data* → **External locations** → *Create* → name `lake`,
    URL `abfss://lake@stinsurancedemo01.dfs.core.windows.net/`, credential `cred_lake` → **Test connection**.
-5. Your workspace has a default catalog named after the workspace. You'll use it (leave the `catalog`
-   widget blank), or create your own and type its name in the widget.
+5. Your workspace has a default catalog named after the workspace (notebook 00 prints it, e.g.
+   `dbw_insurance_demo`). You'll use it: leave the `catalog` widget blank when running notebooks by hand, or
+   create your own catalog and type its name in the widget. Note the name - ADF needs it in step 9.
 
 ## 5. Get the code into Databricks and run the notebooks
 
@@ -198,7 +199,8 @@ Snowflake in step 7; the private key goes into Key Vault in step 8.
    - `ls_snowflake`: account identifier. If the private-key field offers *Azure Key Vault*, keep it pointed at
      `snowflake-svc-adf-private-key`.
 5. Open `pl_insurance_daily_refresh` → *Parameters*: set `repoPath` to
-   `/Users/<your Databricks login email>/insurance-claims-retention-analytics` and `storageAccount`.
+   `/Users/<your Databricks login email>/insurance-claims-retention-analytics`, `storageAccount`, and
+   `catalog` to your catalog's name (step 4.5). ADF can't send an empty notebook parameter to Databricks.
 6. **Debug**. ✅ Five green activities. Open the output of `nb_02_silver_transform` to see the notebook's
    exit value (DQ pass rates, row counts) and a link to the Databricks run. In Snowflake: `SELECT * FROM AUDIT.RECONCILIATION_RESULTS ORDER BY checked_at DESC;`
 7. **Publish all.** Start `tr_daily_0600` only if you want daily runs (it is created stopped).
@@ -252,6 +254,7 @@ Snowflake in step 7; the private key goes into Key Vault in step 8.
 | ADF Snowflake test: "Failed to parse PEM block containing the private key" | The Key Vault secret holds literal `\n` text instead of real line breaks: upload `rsa_key.p8` itself (step 8). Also check *Private key passphrase* is empty - browsers sometimes autofill it |
 | ADF Snowflake test: `HTTP: 404` on `/session/v1/login-request` | Wrong account identifier (often the username was used as the account name). Run the query in step 7.4 |
 | ADF Snowflake test: JWT / authentication error | Public key on `SVC_ADF` doesn't match the private key: `DESC USER SVC_ADF;` and compare `RSA_PUBLIC_KEY_FP` |
+| ADF Databricks activity: "Expected both 'key' and 'value' to be set on elements in the field 'base_parameters'" | A pipeline parameter passed to the notebook is empty (usually `catalog`). Set it to your catalog name (step 9.5) |
 | ADF Databricks activity: notebook not found | `repoPath` must start with `/Users/<email>/...` and match the Git folder name |
 | `sf_reconcile` fails | Working as designed: read `AUDIT.RECONCILIATION_RESULTS` for the run - the failing check names the table |
 

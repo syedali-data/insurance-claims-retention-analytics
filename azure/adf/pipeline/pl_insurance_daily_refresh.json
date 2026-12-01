@@ -214,7 +214,7 @@
             },
             "catalog": {
                 "type": "string",
-                "defaultValue": ""
+                "defaultValue": "dbw_insurance_demo"
             },
             "minPassRate": {
                 "type": "string",
