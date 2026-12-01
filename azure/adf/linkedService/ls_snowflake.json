@@ -6,7 +6,7 @@
 		"type": "SnowflakeV2",
 		"typeProperties": {
 			"authenticationType": "KeyPair",
-			"accountIdentifier": "NJPKERO-ALIMEHDI3678",
+			"accountIdentifier": "NJPKERO-FR42501",
 			"user": "SVC_ADF",
 			"database": "INSURANCE_DB",
 			"warehouse": "TRANSFORM_WH",
