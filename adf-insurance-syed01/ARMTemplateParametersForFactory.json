@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-insurance-syed01"
+		},
+		"ls_snowflake_privateKeyPassphrase": {
+			"value": ""
+		},
+		"ls_databricks_properties_typeProperties_existingClusterId": {
+			"value": "1129-041014-u6domp3u"
+		},
+		"ls_keyvault_properties_typeProperties_baseUrl": {
+			"value": "https://kv-insurance-syed01.vault.azure.net/"
+		},
+		"ls_snowflake_properties_typeProperties_database": {
+			"value": "INSURANCE_DB"
+		},
+		"ls_snowflake_properties_typeProperties_role": {
+			"value": "INSURANCE_TRANSFORMER"
+		}
+	}
+}

@@ -1,0 +1,396 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adf-insurance-syed01"
+		},
+		"ls_snowflake_privateKeyPassphrase": {
+			"type": "secureString",
+			"metadata": "Secure string for 'privateKeyPassphrase' of 'ls_snowflake'"
+		},
+		"ls_databricks_properties_typeProperties_existingClusterId": {
+			"type": "string",
+			"defaultValue": "1129-041014-u6domp3u"
+		},
+		"ls_keyvault_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://kv-insurance-syed01.vault.azure.net/"
+		},
+		"ls_snowflake_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "INSURANCE_DB"
+		},
+		"ls_snowflake_properties_typeProperties_role": {
+			"type": "string",
+			"defaultValue": "INSURANCE_TRANSFORMER"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "[concat(parameters('factoryName'), '/pl_insurance_daily_refresh')]",
+			"type": "Microsoft.DataFactory/factories/pipelines",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"description": "Bronze ingest (Databricks) -> silver + quality gate (Databricks) -> load staging, build core, reconcile (Snowflake). Any failure stops the run before reports are refreshed.",
+				"activities": [
+					{
+						"name": "nb_01_bronze_ingest",
+						"description": "Auto Loader: land new files from lake/landing as bronze Delta tables",
+						"type": "DatabricksNotebook",
+						"dependsOn": [],
+						"policy": {
+							"timeout": "0.01:00:00",
+							"retry": 1,
+							"retryIntervalInSeconds": 120,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"typeProperties": {
+							"notebookPath": {
+								"value": "@{pipeline().parameters.repoPath}/azure/databricks/notebooks/01_bronze_ingest",
+								"type": "Expression"
+							},
+							"baseParameters": {
+								"catalog": {
+									"value": "@pipeline().parameters.catalog",
+									"type": "Expression"
+								},
+								"storage_account": {
+									"value": "@pipeline().parameters.storageAccount",
+									"type": "Expression"
+								},
+								"container": {
+									"value": "@pipeline().parameters.container",
+									"type": "Expression"
+								},
+								"run_id": {
+									"value": "@pipeline().RunId",
+									"type": "Expression"
+								}
+							}
+						},
+						"linkedServiceName": {
+							"referenceName": "ls_databricks",
+							"type": "LinkedServiceReference"
+						}
+					},
+					{
+						"name": "nb_02_silver_transform",
+						"description": "Clean, de-duplicate, score data quality (fails below the gate), export Parquet for Snowflake",
+						"type": "DatabricksNotebook",
+						"dependsOn": [
+							{
+								"activity": "nb_01_bronze_ingest",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"policy": {
+							"timeout": "0.01:00:00",
+							"retry": 0,
+							"retryIntervalInSeconds": 30,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"typeProperties": {
+							"notebookPath": {
+								"value": "@{pipeline().parameters.repoPath}/azure/databricks/notebooks/02_silver_transform",
+								"type": "Expression"
+							},
+							"baseParameters": {
+								"catalog": {
+									"value": "@pipeline().parameters.catalog",
+									"type": "Expression"
+								},
+								"storage_account": {
+									"value": "@pipeline().parameters.storageAccount",
+									"type": "Expression"
+								},
+								"container": {
+									"value": "@pipeline().parameters.container",
+									"type": "Expression"
+								},
+								"run_id": {
+									"value": "@pipeline().RunId",
+									"type": "Expression"
+								},
+								"min_pass_rate": {
+									"value": "@pipeline().parameters.minPassRate",
+									"type": "Expression"
+								}
+							}
+						},
+						"linkedServiceName": {
+							"referenceName": "ls_databricks",
+							"type": "LinkedServiceReference"
+						}
+					},
+					{
+						"name": "sf_load_staging",
+						"description": "Truncate + COPY INTO every Snowflake staging table from the Databricks export",
+						"type": "Script",
+						"dependsOn": [
+							{
+								"activity": "nb_02_silver_transform",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"policy": {
+							"timeout": "0.00:30:00",
+							"retry": 1,
+							"retryIntervalInSeconds": 60,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"linkedServiceName": {
+							"referenceName": "ls_snowflake",
+							"type": "LinkedServiceReference"
+						},
+						"typeProperties": {
+							"scripts": [
+								{
+									"type": "Query",
+									"text": {
+										"value": "CALL AUDIT.SP_LOAD_STAGING('@{pipeline().RunId}')",
+										"type": "Expression"
+									}
+								}
+							],
+							"scriptBlockExecutionTimeout": "00:30:00"
+						}
+					},
+					{
+						"name": "sf_build_core",
+						"description": "Rebuild the CORE star schema",
+						"type": "Script",
+						"dependsOn": [
+							{
+								"activity": "sf_load_staging",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"policy": {
+							"timeout": "0.00:30:00",
+							"retry": 1,
+							"retryIntervalInSeconds": 60,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"linkedServiceName": {
+							"referenceName": "ls_snowflake",
+							"type": "LinkedServiceReference"
+						},
+						"typeProperties": {
+							"scripts": [
+								{
+									"type": "Query",
+									"text": "CALL CORE.SP_BUILD_CORE()"
+								}
+							],
+							"scriptBlockExecutionTimeout": "00:30:00"
+						}
+					},
+					{
+						"name": "sf_reconcile",
+						"description": "Source-to-report reconciliation; the procedure raises an error if any check fails",
+						"type": "Script",
+						"dependsOn": [
+							{
+								"activity": "sf_build_core",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"policy": {
+							"timeout": "0.00:15:00",
+							"retry": 0,
+							"retryIntervalInSeconds": 30,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"linkedServiceName": {
+							"referenceName": "ls_snowflake",
+							"type": "LinkedServiceReference"
+						},
+						"typeProperties": {
+							"scripts": [
+								{
+									"type": "Query",
+									"text": {
+										"value": "CALL AUDIT.SP_RUN_RECONCILIATION('@{pipeline().RunId}')",
+										"type": "Expression"
+									}
+								}
+							],
+							"scriptBlockExecutionTimeout": "00:15:00"
+						}
+					}
+				],
+				"policy": {
+					"elapsedTimeMetric": {}
+				},
+				"parameters": {
+					"repoPath": {
+						"type": "string",
+						"defaultValue": "/Users/alimehdi367@gmail.com/insurance-claims-retention-analytics"
+					},
+					"storageAccount": {
+						"type": "string",
+						"defaultValue": "stinsurancesyed01"
+					},
+					"container": {
+						"type": "string",
+						"defaultValue": "lake"
+					},
+					"catalog": {
+						"type": "string",
+						"defaultValue": "dbw_insurance_demo"
+					},
+					"minPassRate": {
+						"type": "string",
+						"defaultValue": "0.95"
+					}
+				},
+				"folder": {
+					"name": "insurance"
+				},
+				"annotations": [
+					"portfolio",
+					"insurance-analytics"
+				]
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/linkedServices/ls_databricks')]",
+				"[concat(variables('factoryId'), '/linkedServices/ls_snowflake')]"
+			]
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/ls_databricks')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"description": "Runs the bronze and silver notebooks on the existing single-node cluster. Token comes from Key Vault.",
+				"annotations": [],
+				"type": "AzureDatabricks",
+				"typeProperties": {
+					"domain": "https://adb-7405613247245664.4.azuredatabricks.net",
+					"accessToken": {
+						"type": "AzureKeyVaultSecret",
+						"store": {
+							"referenceName": "ls_keyvault",
+							"type": "LinkedServiceReference"
+						},
+						"secretName": "databricks-pat"
+					},
+					"existingClusterId": "[parameters('ls_databricks_properties_typeProperties_existingClusterId')]"
+				}
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/linkedServices/ls_keyvault')]"
+			]
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/ls_keyvault')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"description": "Secrets for the pipeline: Databricks access token and the Snowflake service user's private key.",
+				"annotations": [],
+				"type": "AzureKeyVault",
+				"typeProperties": {
+					"baseUrl": "[parameters('ls_keyvault_properties_typeProperties_baseUrl')]"
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/ls_snowflake')]",
+			"type": "Microsoft.DataFactory/factories/linkedServices",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"description": "Snowflake service user SVC_ADF (TYPE = SERVICE, key-pair authentication, no password).",
+				"annotations": [],
+				"type": "SnowflakeV2",
+				"typeProperties": {
+					"authenticationType": "KeyPair",
+					"accountIdentifier": "NJPKERO-FR42501",
+					"user": "SVC_ADF",
+					"database": "[parameters('ls_snowflake_properties_typeProperties_database')]",
+					"warehouse": "TRANSFORM_WH",
+					"role": "[parameters('ls_snowflake_properties_typeProperties_role')]",
+					"privateKey": {
+						"type": "AzureKeyVaultSecret",
+						"store": {
+							"referenceName": "ls_keyvault",
+							"type": "LinkedServiceReference"
+						},
+						"secretName": "snowflake-svc-adf-private-key"
+					},
+					"privateKeyPassphrase": {
+						"type": "SecureString",
+						"value": "[parameters('ls_snowflake_privateKeyPassphrase')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/linkedServices/ls_keyvault')]"
+			]
+		},
+		{
+			"name": "[concat(parameters('factoryName'), '/tr_daily_0600')]",
+			"type": "Microsoft.DataFactory/factories/triggers",
+			"apiVersion": "2018-06-01",
+			"properties": {
+				"description": "Daily refresh at 06:00 Toronto time. Created stopped: start it in ADF Studio (Manage > Triggers) when you want it.",
+				"annotations": [],
+				"runtimeState": "Stopped",
+				"pipelines": [
+					{
+						"pipelineReference": {
+							"referenceName": "pl_insurance_daily_refresh",
+							"type": "PipelineReference"
+						},
+						"parameters": {}
+					}
+				],
+				"type": "ScheduleTrigger",
+				"typeProperties": {
+					"recurrence": {
+						"frequency": "Day",
+						"interval": 1,
+						"startTime": "2026-12-01T06:00:00",
+						"timeZone": "Eastern Standard Time",
+						"schedule": {
+							"minutes": [
+								0
+							],
+							"hours": [
+								6
+							]
+						}
+					}
+				}
+			},
+			"dependsOn": [
+				"[concat(variables('factoryId'), '/pipelines/pl_insurance_daily_refresh')]"
+			]
+		}
+	]
+}
