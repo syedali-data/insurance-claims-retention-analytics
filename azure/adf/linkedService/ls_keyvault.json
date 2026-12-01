@@ -1,11 +1,11 @@
 {
-    "name": "ls_keyvault",
-    "properties": {
-        "description": "Secrets for the pipeline: Databricks access token and the Snowflake service user's private key.",
-        "annotations": [],
-        "type": "AzureKeyVault",
-        "typeProperties": {
-            "baseUrl": "https://<key_vault_name>.vault.azure.net/"
-        }
-    }
+	"name": "ls_keyvault",
+	"properties": {
+		"description": "Secrets for the pipeline: Databricks access token and the Snowflake service user's private key.",
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://kv-insurance-syed01.vault.azure.net/"
+		}
+	}
 }
