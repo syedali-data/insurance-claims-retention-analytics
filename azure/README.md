@@ -163,8 +163,9 @@ Snowflake in step 7; the private key goes into Key Vault in step 8.
 
 3. Compare `SELECT * FROM MART.EXEC_SUMMARY_YEARLY ORDER BY year;` with the local
    `reports/kpi_report.xlsx` → *Executive summary*. They should match.
-4. Note your **account identifier** (account menu → *Account* → *View account details*, format
-   `ORGNAME-ACCOUNTNAME`).
+4. Note your **account identifier** (format `ORGNAME-ACCOUNTNAME`). The surest way to get it:
+   `SELECT CURRENT_ORGANIZATION_NAME() || '-' || CURRENT_ACCOUNT_NAME();` - don't confuse the account name
+   with your login username, which the account menu also shows.
 
 ## 8. Key Vault
 
@@ -173,12 +174,13 @@ Snowflake in step 7; the private key goes into Key Vault in step 8.
 3. Add two secrets:
    - `databricks-pat`: in Databricks → your profile → *Settings* → *Developer* → *Access tokens* → generate one
      (90-day lifetime is fine).
-   - `snowflake-svc-adf-private-key`: the private key on **one line, with `\n` written where each line break was**,
-     as ADF's Snowflake connector expects:
+   - `snowflake-svc-adf-private-key`: the `rsa_key.p8` file **as it is, with its real line breaks**:
      ```bash
-     awk 'NF {sub(/\r/, ""); printf "%s\\n", $0}' rsa_key.p8 > rsa_key_oneline.txt
-     az keyvault secret set --vault-name kv-insurance-demo01 --name snowflake-svc-adf-private-key --file rsa_key_oneline.txt
+     az keyvault secret set --vault-name kv-insurance-demo01 --name snowflake-svc-adf-private-key --file rsa_key.p8 --query name -o tsv
      ```
+     (`--query name` stops the CLI from printing the key.) The "write `\n` for each line break" rule in
+     Microsoft's docs is only for pasting the key *inline* into the linked-service JSON, where JSON turns `\n`
+     into a line break. A Key Vault secret is passed through as stored, so it must hold the real PEM text.
 
 ## 9. Azure Data Factory
 
@@ -247,7 +249,9 @@ Snowflake in step 7; the private key goes into Key Vault in step 8.
 | `ModuleNotFoundError: insurance_etl` | Run the notebooks from the **Git folder**, not a copied notebook; the code imports from `azure/databricks/` |
 | Snowflake `LIST @STAGING.SILVER_STAGE` is empty or denied | Consent URL not accepted, or the Snowflake app lacks **Storage Blob Data Reader**; stage URL uses `blob.core.windows.net` |
 | `COPY INTO` column mismatch | A silver column changed: update `01_staging_and_audit.sql`. The local test `test_staging_loaded_every_silver_row` catches this |
-| ADF Snowflake test connection: key error | Private key not in the one-line `\n` format (step 8), or public key in Snowflake doesn't match (`DESC USER SVC_ADF;`) |
+| ADF Snowflake test: "Failed to parse PEM block containing the private key" | The Key Vault secret holds literal `\n` text instead of real line breaks: upload `rsa_key.p8` itself (step 8). Also check *Private key passphrase* is empty - browsers sometimes autofill it |
+| ADF Snowflake test: `HTTP: 404` on `/session/v1/login-request` | Wrong account identifier (often the username was used as the account name). Run the query in step 7.4 |
+| ADF Snowflake test: JWT / authentication error | Public key on `SVC_ADF` doesn't match the private key: `DESC USER SVC_ADF;` and compare `RSA_PUBLIC_KEY_FP` |
 | ADF Databricks activity: notebook not found | `repoPath` must start with `/Users/<email>/...` and match the Git folder name |
 | `sf_reconcile` fails | Working as designed: read `AUDIT.RECONCILIATION_RESULTS` for the run - the failing check names the table |
 
