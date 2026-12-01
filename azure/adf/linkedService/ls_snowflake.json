@@ -5,7 +5,7 @@
         "annotations": [],
         "type": "SnowflakeV2",
         "typeProperties": {
-            "accountIdentifier": "<orgname>-<account_name>",
+            "accountIdentifier": "NJPKERO-ALIMEHDI3678",
             "database": "INSURANCE_DB",
             "warehouse": "TRANSFORM_WH",
             "authenticationType": "KeyPair",

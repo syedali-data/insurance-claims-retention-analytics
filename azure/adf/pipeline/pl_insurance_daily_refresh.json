@@ -202,11 +202,11 @@
         "parameters": {
             "repoPath": {
                 "type": "string",
-                "defaultValue": "/Users/<your_databricks_login_email>/insurance-claims-retention-analytics"
+                "defaultValue": "/Users/alimehdi367@gmail.com/insurance-claims-retention-analytics"
             },
             "storageAccount": {
                 "type": "string",
-                "defaultValue": "<storage_account>"
+                "defaultValue": "stinsurancesyed01"
             },
             "container": {
                 "type": "string",

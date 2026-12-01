@@ -5,7 +5,7 @@
         "annotations": [],
         "type": "AzureDatabricks",
         "typeProperties": {
-            "domain": "https://<databricks_workspace_url>",
+            "domain": "https://adb-7405613247245664.4.azuredatabricks.net",
             "accessToken": {
                 "type": "AzureKeyVaultSecret",
                 "store": {
@@ -14,7 +14,7 @@
                 },
                 "secretName": "databricks-pat"
             },
-            "existingClusterId": "<databricks_cluster_id>"
+            "existingClusterId": "1129-041014-u6domp3u"
         }
     }
 }
