@@ -1,28 +1,24 @@
 {
-    "name": "ls_snowflake",
-    "properties": {
-        "description": "Snowflake service user SVC_ADF (TYPE = SERVICE, key-pair authentication, no password).",
-        "annotations": [],
-        "type": "SnowflakeV2",
-        "typeProperties": {
-            "accountIdentifier": "NJPKERO-ALIMEHDI3678",
-            "database": "INSURANCE_DB",
-            "warehouse": "TRANSFORM_WH",
-            "authenticationType": "KeyPair",
-            "user": "SVC_ADF",
-            "role": "INSURANCE_TRANSFORMER",
-            "privateKey": {
-                "type": "AzureKeyVaultSecret",
-                "store": {
-                    "referenceName": "ls_keyvault",
-                    "type": "LinkedServiceReference"
-                },
-                "secretName": "snowflake-svc-adf-private-key"
-            }
-        },
-        "connectVia": {
-            "referenceName": "AutoResolveIntegrationRuntime",
-            "type": "IntegrationRuntimeReference"
-        }
-    }
+	"name": "ls_snowflake",
+	"properties": {
+		"description": "Snowflake service user SVC_ADF (TYPE = SERVICE, key-pair authentication, no password).",
+		"annotations": [],
+		"type": "SnowflakeV2",
+		"typeProperties": {
+			"authenticationType": "KeyPair",
+			"accountIdentifier": "NJPKERO-ALIMEHDI3678",
+			"user": "SVC_ADF",
+			"database": "INSURANCE_DB",
+			"warehouse": "TRANSFORM_WH",
+			"role": "INSURANCE_TRANSFORMER",
+			"privateKey": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "ls_keyvault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "snowflake-svc-adf-private-key"
+			}
+		}
+	}
 }
